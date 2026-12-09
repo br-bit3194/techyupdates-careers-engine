@@ -1,562 +1,9 @@
 {
   "version": 1,
-  "last_updated": "2026-12-08T12:06:14.560833+00:00",
-  "total_sent_urls": 3856,
-  "total_sent_keys": 3844,
+  "last_updated": "2026-12-09T13:14:24.664162+00:00",
+  "total_sent_urls": 3905,
+  "total_sent_keys": 3893,
   "sent_urls": {
-    "https://job-boards.greenhouse.io/anthropic/jobs/5476577008": {
-      "company": "Anthropic",
-      "title": "Applied AI Architect",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5476577008",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "https://job-boards.greenhouse.io/anthropic/jobs/5459191008": {
-      "company": "Anthropic",
-      "title": "Research Engineer, Cybersecurity RL",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5459191008",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "https://stripe.com/jobs/search?gh_jid=7524334": {
-      "company": "Stripe",
-      "title": "Business Development Manager, Agentic Commerce",
-      "url": "https://stripe.com/jobs/search?gh_jid=7524334",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "https://stripe.com/jobs/search?gh_jid=8354754": {
-      "company": "Stripe",
-      "title": "Solutions Architect (Japan)",
-      "url": "https://stripe.com/jobs/search?gh_jid=8354754",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "https://databricks.com/company/careers/open-positions/job?gh_jid=7827370002": {
-      "company": "Databricks",
-      "title": "Evergreen Solutions Architect",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7827370002",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "https://databricks.com/company/careers/open-positions/job?gh_jid=8762366002": {
-      "company": "Databricks",
-      "title": "Sr. Solutions Architect (CustomerLake)",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8762366002",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "https://boards.greenhouse.io/andurilindustries/jobs/5176745007?gh_jid=5176745007": {
-      "company": "Anduril",
-      "title": "Product Sourcing Engineer, Autonomous Airpower",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5176745007?gh_jid=5176745007",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "https://boards.greenhouse.io/andurilindustries/jobs/5079841007?gh_jid=5079841007": {
-      "company": "Anduril",
-      "title": "Senior Supplier Industrialization Engineer, Composite Structures",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5079841007?gh_jid=5079841007",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "https://boards.greenhouse.io/andurilindustries/jobs/5288674007?gh_jid=5288674007": {
-      "company": "Anduril",
-      "title": "Staff Robotics Software Engineer",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5288674007?gh_jid=5288674007",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "https://careers.datadoghq.com/detail/8334640?gh_jid=8334640": {
-      "company": "Datadog",
-      "title": "Senior Sales Engineer",
-      "url": "https://careers.datadoghq.com/detail/8334640/?gh_jid=8334640",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "https://jobicy.com/jobs/154018-full-stack-engineer-back-end-leaning": {
-      "company": "Elevenlabs",
-      "title": "Full-Stack Engineer (Back-End Leaning)",
-      "url": "https://jobicy.com/jobs/154018-full-stack-engineer-back-end-leaning",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "https://jobicy.com/jobs/152754-senior-backend-engineer-4": {
-      "company": "Gremlin",
-      "title": "Senior Backend Engineer",
-      "url": "https://jobicy.com/jobs/152754-senior-backend-engineer-4",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "https://jobicy.com/jobs/148702-engineering-manager-linux-hardware-enablement": {
-      "company": "Canonical",
-      "title": "Engineering Manager - Linux Hardware Enablement",
-      "url": "https://jobicy.com/jobs/148702-engineering-manager-linux-hardware-enablement",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "https://jobicy.com/jobs/152752-senior-backend-engineer-core-team": {
-      "company": "Playson",
-      "title": "Senior Backend Engineer (Core Team)",
-      "url": "https://jobicy.com/jobs/152752-senior-backend-engineer-core-team",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "https://jobicy.com/jobs/152763-member-of-technical-staff-applied-ai": {
-      "company": "Reka",
-      "title": "Member of Technical Staff (Applied AI)",
-      "url": "https://jobicy.com/jobs/152763-member-of-technical-staff-applied-ai",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "https://jobicy.com/jobs/152707-fullstack-software-engineer-core": {
-      "company": "Dataiku",
-      "title": "Fullstack Software Engineer - Core",
-      "url": "https://jobicy.com/jobs/152707-fullstack-software-engineer-core",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "https://jobicy.com/jobs/150274-devices-iot-field-engineering-manager-americas": {
-      "company": "Canonical",
-      "title": "Devices & IOT Field Engineering Manager",
-      "url": "https://jobicy.com/jobs/150274-devices-iot-field-engineering-manager-americas",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "https://jobicy.com/jobs/159827-senior-salesforce-platform-engineer": {
-      "company": "Amplitude",
-      "title": "Senior Salesforce Platform Engineer",
-      "url": "https://jobicy.com/jobs/159827-senior-salesforce-platform-engineer",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "https://jobicy.com/jobs/159780-project-lion-senior-prompt-engineer-spain-remote-part-time": {
-      "company": "Welo Global",
-      "title": "Project Lion - Senior Prompt Engineer - Spain (Remote, Part-Time)",
-      "url": "https://jobicy.com/jobs/159780-project-lion-senior-prompt-engineer-spain-remote-part-time",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "https://jobicy.com/jobs/159740-cloud-ai-engineer-legal-compliance": {
-      "company": "Binance",
-      "title": "Cloud AI Engineer (Legal & Compliance)",
-      "url": "https://jobicy.com/jobs/159740-cloud-ai-engineer-legal-compliance",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "https://jobicy.com/jobs/159745-senior-fullstack-engineer-fanx-ai": {
-      "company": "SeatGeek",
-      "title": "Senior Fullstack Engineer, FanX AI",
-      "url": "https://jobicy.com/jobs/159745-senior-fullstack-engineer-fanx-ai",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "https://in.linkedin.com/jobs/view/software-engineering-intern-server-backend-at-nudge-4487658644": {
-      "company": "Nudge",
-      "title": "Software Engineering Intern - Server (Backend)",
-      "url": "https://in.linkedin.com/jobs/view/software-engineering-intern-server-backend-at-nudge-4487658644",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "https://in.linkedin.com/jobs/view/mern-full-stack-developer-internship-at-rnp-tech-pte-ltd-4487693154": {
-      "company": "RNP TECH PTE LTD",
-      "title": "MERN Full Stack Developer Internship",
-      "url": "https://in.linkedin.com/jobs/view/mern-full-stack-developer-internship-at-rnp-tech-pte-ltd-4487693154",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "https://in.linkedin.com/jobs/view/software-engineering-intern-client-mobile-at-nudge-4487655731": {
-      "company": "Nudge",
-      "title": "Software Engineering Intern - Client (Mobile)",
-      "url": "https://in.linkedin.com/jobs/view/software-engineering-intern-client-mobile-at-nudge-4487655731",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "https://www.linkedin.com/jobs/view/software-engineer-intern-ads-interface-2027-summer-at-tiktok-4462331090": {
-      "company": "TikTok",
-      "title": "Software Engineer Intern (Ads Interface) - 2027 Summer",
-      "url": "https://www.linkedin.com/jobs/view/software-engineer-intern-ads-interface-2027-summer-at-tiktok-4462331090",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "https://id.linkedin.com/jobs/view/software-engineer-intern-mandarin-speaker-at-pt-yonyou-network-indonesia-4478416060": {
-      "company": "PT Yonyou Network Indonesia",
-      "title": "Software Engineer Intern Mandarin Speaker",
-      "url": "https://id.linkedin.com/jobs/view/software-engineer-intern-mandarin-speaker-at-pt-yonyou-network-indonesia-4478416060",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "https://www.linkedin.com/jobs/view/software-engineer-intern-bci-applications-at-neuralink-4462353620": {
-      "company": "Neuralink",
-      "title": "Software Engineer Intern, BCI Applications",
-      "url": "https://www.linkedin.com/jobs/view/software-engineer-intern-bci-applications-at-neuralink-4462353620",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "https://www.linkedin.com/jobs/view/software-engineering-intern-at-garner-health-4462347625": {
-      "company": "Garner Health",
-      "title": "Software Engineering Intern",
-      "url": "https://www.linkedin.com/jobs/view/software-engineering-intern-at-garner-health-4462347625",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "https://www.linkedin.com/jobs/view/software-development-intern-at-hdr-4470745405": {
-      "company": "HDR",
-      "title": "Software Development Intern",
-      "url": "https://www.linkedin.com/jobs/view/software-development-intern-at-hdr-4470745405",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "https://www.linkedin.com/jobs/view/software-development-intern-rr-at-hdr-4462342718": {
-      "company": "HDR",
-      "title": "Software Development Intern-RR",
-      "url": "https://www.linkedin.com/jobs/view/software-development-intern-rr-at-hdr-4462342718",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "https://in.linkedin.com/jobs/view/diploma-engineer-4487698043": {
-      "company": "National engineerings industries Ltd",
-      "title": "Diploma engineer",
-      "url": "https://in.linkedin.com/jobs/view/diploma-engineer-4487698043",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "https://in.linkedin.com/jobs/view/inside-sales-engineer-trainee-at-flexiple-4488813160": {
-      "company": "Flexiple",
-      "title": "Inside Sales Engineer / Trainee",
-      "url": "https://in.linkedin.com/jobs/view/inside-sales-engineer-trainee-at-flexiple-4488813160",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "https://in.linkedin.com/jobs/view/design-engineer-amp-capacity-planner-plg-at-brose-group-4486231186": {
-      "company": "Brose Group",
-      "title": "Design Engineer &amp; Capacity Planner-PLG",
-      "url": "https://in.linkedin.com/jobs/view/design-engineer-amp-capacity-planner-plg-at-brose-group-4486231186",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "https://in.linkedin.com/jobs/view/1-lead-product-engineer-%E2%80%93-solar-inverter-battery-systems-2-junior-electrical-engineer-%E2%80%93-design-documentation-testing-3-sales-application-engineer-4-admin-hr-executive-5-accountant-at-suiso-energy-private-limited-4487130460": {
-      "company": "SUISO ENERGY PRIVATE LIMITED",
-      "title": "1. Lead Product Engineer – Solar, Inverter & Battery Systems 2. Junior Electrical Engineer – Design, Documentation & Testing 3. Sales Application Engineer 4. Admin & HR Executive 5. Accountant",
-      "url": "https://in.linkedin.com/jobs/view/1-lead-product-engineer-%E2%80%93-solar-inverter-battery-systems-2-junior-electrical-engineer-%E2%80%93-design-documentation-testing-3-sales-application-engineer-4-admin-hr-executive-5-accountant-at-suiso-energy-private-limited-4487130460",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "https://in.linkedin.com/jobs/view/associate-industrial-engineer-at-analog-devices-4451257319": {
-      "company": "Analog Devices",
-      "title": "Associate Industrial Engineer",
-      "url": "https://in.linkedin.com/jobs/view/associate-industrial-engineer-at-analog-devices-4451257319",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "https://in.linkedin.com/jobs/view/field-service-engineer-at-nordson-corporation-4461647321": {
-      "company": "Nordson Corporation",
-      "title": "Field Service Engineer",
-      "url": "https://in.linkedin.com/jobs/view/field-service-engineer-at-nordson-corporation-4461647321",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "https://in.linkedin.com/jobs/view/software-engineer-at-foodhub-4487642651": {
-      "company": "Foodhub",
-      "title": "Software Engineer",
-      "url": "https://in.linkedin.com/jobs/view/software-engineer-at-foodhub-4487642651",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "https://in.linkedin.com/jobs/view/sde-i-frontend-react-%2B-react-native-at-flexiple-4488816047": {
-      "company": "Flexiple",
-      "title": "SDE I - Frontend (React + React Native)",
-      "url": "https://in.linkedin.com/jobs/view/sde-i-frontend-react-%2B-react-native-at-flexiple-4488816047",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "https://in.linkedin.com/jobs/view/fullstack-software-engineer-remote-at-joblet-ai-4487677161": {
-      "company": "Joblet-AI",
-      "title": "Fullstack Software Engineer (Remote)",
-      "url": "https://in.linkedin.com/jobs/view/fullstack-software-engineer-remote-at-joblet-ai-4487677161",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "https://in.linkedin.com/jobs/view/backend-engineer-%E2%80%93-gtm-engineering-at-jobgether-4487669594": {
-      "company": "Jobgether",
-      "title": "Backend Engineer – GTM Engineering",
-      "url": "https://in.linkedin.com/jobs/view/backend-engineer-%E2%80%93-gtm-engineering-at-jobgether-4487669594",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "https://in.linkedin.com/jobs/view/sde-i-java-at-flexiple-4488804354": {
-      "company": "Flexiple",
-      "title": "SDE I - Java",
-      "url": "https://in.linkedin.com/jobs/view/sde-i-java-at-flexiple-4488804354",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "https://in.linkedin.com/jobs/view/associate-software-engineer-%E2%80%93-salesforce-at-millerknoll-4461985653": {
-      "company": "MillerKnoll",
-      "title": "Associate Software Engineer – Salesforce",
-      "url": "https://in.linkedin.com/jobs/view/associate-software-engineer-%E2%80%93-salesforce-at-millerknoll-4461985653",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "https://in.linkedin.com/jobs/view/software-development-engineer-sde-%E2%80%93-mobile-ios-android-with-web-at-niti-aide-4487115796": {
-      "company": "Niti Aide",
-      "title": "Software Development Engineer (SDE) – Mobile (iOS & Android) with Web",
-      "url": "https://in.linkedin.com/jobs/view/software-development-engineer-sde-%E2%80%93-mobile-ios-android-with-web-at-niti-aide-4487115796",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "https://in.linkedin.com/jobs/view/gtm-engineer-at-jobgether-4487663679": {
-      "company": "Jobgether",
-      "title": "GTM Engineer",
-      "url": "https://in.linkedin.com/jobs/view/gtm-engineer-at-jobgether-4487663679",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "https://in.linkedin.com/jobs/view/iot-software-developer-device-engineering-team-husky-india-guindy-chennai-at-husky-technologies-4487669946": {
-      "company": "Husky Technologies",
-      "title": "IoT Software Developer - Device Engineering Team-Husky(India) Guindy, Chennai",
-      "url": "https://in.linkedin.com/jobs/view/iot-software-developer-device-engineering-team-husky-india-guindy-chennai-at-husky-technologies-4487669946",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "https://in.linkedin.com/jobs/view/web-developer-at-rudra-it-networks-4487649293": {
-      "company": "Rudra IT Networks",
-      "title": "Web Developer",
-      "url": "https://in.linkedin.com/jobs/view/web-developer-at-rudra-it-networks-4487649293",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "https://in.linkedin.com/jobs/view/sde-i-golang-at-flexiple-4488788592": {
-      "company": "Flexiple",
-      "title": "SDE I - Golang",
-      "url": "https://in.linkedin.com/jobs/view/sde-i-golang-at-flexiple-4488788592",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "https://in.linkedin.com/jobs/view/software-engineer-at-ai-vidya-4487116682": {
-      "company": "AI Vidya",
-      "title": "Software Engineer",
-      "url": "https://in.linkedin.com/jobs/view/software-engineer-at-ai-vidya-4487116682",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "https://in.linkedin.com/jobs/view/software-engineer-at-scoutit-4487630657": {
-      "company": "Scoutit",
-      "title": "Software Engineer",
-      "url": "https://in.linkedin.com/jobs/view/software-engineer-at-scoutit-4487630657",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "https://in.linkedin.com/jobs/view/developer-iii-software-engineering-net-fullstack-at-ust-4411586387": {
-      "company": "UST",
-      "title": "Developer III - Software Engineering - .NET Fullstack",
-      "url": "https://in.linkedin.com/jobs/view/developer-iii-software-engineering-net-fullstack-at-ust-4411586387",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "https://in.linkedin.com/jobs/view/software-engineer-backend-services-at-truveta-4434639696": {
-      "company": "Truveta",
-      "title": "Software Engineer - Backend Services",
-      "url": "https://in.linkedin.com/jobs/view/software-engineer-backend-services-at-truveta-4434639696",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "https://in.linkedin.com/jobs/view/software-development-engineer-time-pay-innovation-at-amazon-4472450191": {
-      "company": "Amazon",
-      "title": "Software Development Engineer, Time & Pay Innovation",
-      "url": "https://in.linkedin.com/jobs/view/software-development-engineer-time-pay-innovation-at-amazon-4472450191",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "https://in.linkedin.com/jobs/view/software-engineer-ii-sde-2-backend-at-nudge-4487670394": {
-      "company": "Nudge",
-      "title": "Software Engineer II (SDE 2) - Backend",
-      "url": "https://in.linkedin.com/jobs/view/software-engineer-ii-sde-2-backend-at-nudge-4487670394",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "https://in.linkedin.com/jobs/view/software-dev-engineer-ii-paragon-at-amazon-4463143726": {
-      "company": "Amazon",
-      "title": "Software Dev Engineer II, Paragon",
-      "url": "https://in.linkedin.com/jobs/view/software-dev-engineer-ii-paragon-at-amazon-4463143726",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "https://in.linkedin.com/jobs/view/senior-software-engineer-golang-microservices-cloud-7-to-11-years-bangalore-at-cisco-4480871799": {
-      "company": "Cisco",
-      "title": "Senior Software Engineer | Golang, Microservices, Cloud | 7 to 11 Years | Bangalore",
-      "url": "https://in.linkedin.com/jobs/view/senior-software-engineer-golang-microservices-cloud-7-to-11-years-bangalore-at-cisco-4480871799",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "https://in.linkedin.com/jobs/view/senior-software-engineer-%E2%80%93-java-full-stack-at-toast-4435174751": {
-      "company": "Toast",
-      "title": "Senior Software Engineer – Java Full Stack",
-      "url": "https://in.linkedin.com/jobs/view/senior-software-engineer-%E2%80%93-java-full-stack-at-toast-4435174751",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "https://in.linkedin.com/jobs/view/developer-l3-at-wipro-4488814431": {
-      "company": "Wipro",
-      "title": "DEVELOPER L3",
-      "url": "https://in.linkedin.com/jobs/view/developer-l3-at-wipro-4488814431",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "https://in.linkedin.com/jobs/view/senior-applications-developer-full-stack-c%23-dotnet-mvc-angular-azure-cloud-at-ups-4457651926": {
-      "company": "UPS",
-      "title": "Senior Applications Developer - Full Stack-C#, Dotnet, MVC, Angular, Azure Cloud",
-      "url": "https://in.linkedin.com/jobs/view/senior-applications-developer-full-stack-c%23-dotnet-mvc-angular-azure-cloud-at-ups-4457651926",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "https://kr.linkedin.com/jobs/view/%EC%BD%94%EC%96%B4%ED%94%8C%EB%9E%AB%ED%8F%BC%EC%9C%A0%EB%8B%9B-back-end-%EA%B0%9C%EB%B0%9C%EC%B1%84%EC%9A%A9-at-cj-olive-young-4426596895": {
-      "company": "CJ OLIVE YOUNG",
-      "title": "코어플랫폼유닛 Back-end 개발채용",
-      "url": "https://kr.linkedin.com/jobs/view/%EC%BD%94%EC%96%B4%ED%94%8C%EB%9E%AB%ED%8F%BC%EC%9C%A0%EB%8B%9B-back-end-%EA%B0%9C%EB%B0%9C%EC%B1%84%EC%9A%A9-at-cj-olive-young-4426596895",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "https://fr.linkedin.com/jobs/view/backend-engineer-%E2%80%94-scalable-ai-platform-at-mistral-4487100822": {
-      "company": "Mistral",
-      "title": "Backend Engineer — Scalable AI Platform",
-      "url": "https://fr.linkedin.com/jobs/view/backend-engineer-%E2%80%94-scalable-ai-platform-at-mistral-4487100822",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "https://hr.linkedin.com/jobs/view/senior-backend-engineer-croatia-at-hibob-4488782368": {
-      "company": "HiBob",
-      "title": "Senior Backend Engineer - Croatia",
-      "url": "https://hr.linkedin.com/jobs/view/senior-backend-engineer-croatia-at-hibob-4488782368",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "https://uk.linkedin.com/jobs/view/senior-backend-engineer-at-albert-bow-4454545347": {
-      "company": "Albert Bow",
-      "title": "Senior Backend Engineer",
-      "url": "https://uk.linkedin.com/jobs/view/senior-backend-engineer-at-albert-bow-4454545347",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "https://it.linkedin.com/jobs/view/software-engineer-iii-backend-consumer-growth-domain-at-satispay-4397618704": {
-      "company": "Satispay",
-      "title": "Software Engineer III, Backend - Consumer Growth Domain",
-      "url": "https://it.linkedin.com/jobs/view/software-engineer-iii-backend-consumer-growth-domain-at-satispay-4397618704",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "https://it.linkedin.com/jobs/view/software-engineer-iii-backend-consumer-payment-services-domain-at-satispay-4397629412": {
-      "company": "Satispay",
-      "title": "Software Engineer III, Backend - Consumer Payment & Services Domain",
-      "url": "https://it.linkedin.com/jobs/view/software-engineer-iii-backend-consumer-payment-services-domain-at-satispay-4397629412",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "https://it.linkedin.com/jobs/view/senior-back-end-developer-at-arxivar-able-tech-s-p-a-4464533129": {
-      "company": "ARXivar - ABLE TECH S.P.A.",
-      "title": "SENIOR BACK END DEVELOPER",
-      "url": "https://it.linkedin.com/jobs/view/senior-back-end-developer-at-arxivar-able-tech-s-p-a-4464533129",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "https://om.linkedin.com/jobs/view/backend-developer-engineer-%E2%80%93-omani-nationals-only-at-classera-4486682715": {
-      "company": "Classera",
-      "title": "Backend Developer Engineer – Omani Nationals Only",
-      "url": "https://om.linkedin.com/jobs/view/backend-developer-engineer-%E2%80%93-omani-nationals-only-at-classera-4486682715",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "https://in.linkedin.com/jobs/view/full-stack-developer-%E2%80%93-core-technology-team-at-halbex-4486680743": {
-      "company": "Halbex",
-      "title": "Full-Stack Developer – Core Technology Team",
-      "url": "https://in.linkedin.com/jobs/view/full-stack-developer-%E2%80%93-core-technology-team-at-halbex-4486680743",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "https://in.linkedin.com/jobs/view/full-stack-developer-at-onemagnify-4487103424": {
-      "company": "OneMagnify",
-      "title": "Full Stack Developer",
-      "url": "https://in.linkedin.com/jobs/view/full-stack-developer-at-onemagnify-4487103424",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "https://in.linkedin.com/jobs/view/software-engineer-full-stack-at-flexiple-4488796289": {
-      "company": "Flexiple",
-      "title": "Software Engineer (Full Stack)",
-      "url": "https://in.linkedin.com/jobs/view/software-engineer-full-stack-at-flexiple-4488796289",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "https://in.linkedin.com/jobs/view/full-stack-developer-next-js-at-welatino-traveltech-llp-4486556213": {
-      "company": "Welatino Traveltech LLP",
-      "title": "Full Stack Developer (Next.js)",
-      "url": "https://in.linkedin.com/jobs/view/full-stack-developer-next-js-at-welatino-traveltech-llp-4486556213",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "https://in.linkedin.com/jobs/view/senior-full-stack-software-engineer-at-dodge-construction-network-4488768813": {
-      "company": "Dodge Construction Network",
-      "title": "Senior Full-Stack Software Engineer",
-      "url": "https://in.linkedin.com/jobs/view/senior-full-stack-software-engineer-at-dodge-construction-network-4488768813",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "https://in.linkedin.com/jobs/view/senior-backend-engineer-india-at-gitlab-4454831107": {
-      "company": "GitLab",
-      "title": "Senior Backend Engineer, India",
-      "url": "https://in.linkedin.com/jobs/view/senior-backend-engineer-india-at-gitlab-4454831107",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "https://in.linkedin.com/jobs/view/sr-java-developer-irc300496-at-globallogic-4453522911": {
-      "company": "GlobalLogic",
-      "title": "Sr. Java Developer IRC300496",
-      "url": "https://in.linkedin.com/jobs/view/sr-java-developer-irc300496-at-globallogic-4453522911",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "https://in.linkedin.com/jobs/view/senior-specialty-software-engineer-java-e-trading-at-wells-fargo-4472094548": {
-      "company": "Wells Fargo",
-      "title": "Senior Specialty Software Engineer - Java, E-Trading",
-      "url": "https://in.linkedin.com/jobs/view/senior-specialty-software-engineer-java-e-trading-at-wells-fargo-4472094548",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "https://in.linkedin.com/jobs/view/sr-systems-java-developer-at-thermo-fisher-scientific-4486683839": {
-      "company": "Thermo Fisher Scientific",
-      "title": "Sr. Systems Java Developer",
-      "url": "https://in.linkedin.com/jobs/view/sr-systems-java-developer-at-thermo-fisher-scientific-4486683839",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "https://it.linkedin.com/jobs/view/senior-backend-software-engineer-core-domain-at-satispay-4386895217": {
-      "company": "Satispay",
-      "title": "Senior Backend Software Engineer - Core Domain",
-      "url": "https://it.linkedin.com/jobs/view/senior-backend-software-engineer-core-domain-at-satispay-4386895217",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "https://vn.linkedin.com/jobs/view/senior-golang-developer-backend-aws-mysql-at-andpad-vietnam-4408656418": {
-      "company": "ANDPAD VietNam",
-      "title": "Senior Golang Developer (Backend, AWS, MySQL)",
-      "url": "https://vn.linkedin.com/jobs/view/senior-golang-developer-backend-aws-mysql-at-andpad-vietnam-4408656418",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "https://pl.linkedin.com/jobs/view/senior-backend-engineer-international-engineering-at-whatnot-4425874920": {
-      "company": "Whatnot",
-      "title": "Senior Backend Engineer, International Engineering",
-      "url": "https://pl.linkedin.com/jobs/view/senior-backend-engineer-international-engineering-at-whatnot-4425874920",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "https://vn.linkedin.com/jobs/view/senior-java-engineer-backend-at-vortech-service-company-limited-4487671971": {
-      "company": "VORTECH SERVICE COMPANY LIMITED",
-      "title": "Senior Java Engineer (Backend)",
-      "url": "https://vn.linkedin.com/jobs/view/senior-java-engineer-backend-at-vortech-service-company-limited-4487671971",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
     "https://job-boards.greenhouse.io/anthropic/jobs/5454800008": {
       "company": "Anthropic",
       "title": "AI Outcomes Manager, Enterprise Tech",
@@ -26995,562 +26442,905 @@
       "url": "https://in.linkedin.com/jobs/view/web-development-intern-at-thinknovaa-4497428072",
       "last_sent": "2026-12-08T12:06:14.560833+00:00",
       "first_seen": "2026-12-08T12:06:14.560833+00:00"
+    },
+    "https://job-boards.greenhouse.io/anthropic/jobs/5505954008": {
+      "company": "Anthropic",
+      "title": "Hardware Systems Engineer, Signal Integrity",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5505954008",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://job-boards.greenhouse.io/anthropic/jobs/5505796008": {
+      "company": "Anthropic",
+      "title": "Hardware Systems Engineer, Thermal",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5505796008",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://job-boards.greenhouse.io/anthropic/jobs/5505078008": {
+      "company": "Anthropic",
+      "title": "Head of Training and Curriculum",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5505078008",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://job-boards.greenhouse.io/anthropic/jobs/5420994008": {
+      "company": "Anthropic",
+      "title": "Integrations Engineer, GTM Systems",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5420994008",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://job-boards.greenhouse.io/anthropic/jobs/5498426008": {
+      "company": "Anthropic",
+      "title": "Internal Mobility Partner",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5498426008",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://job-boards.greenhouse.io/anthropic/jobs/5502282008": {
+      "company": "Anthropic",
+      "title": "Manager, Compute Infrastructure Procurement Operations - Equipment Lease Administration",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5502282008",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://job-boards.greenhouse.io/anthropic/jobs/5399162008": {
+      "company": "Anthropic",
+      "title": "Manufacturing Engineer",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5399162008",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://job-boards.greenhouse.io/anthropic/jobs/5506000008": {
+      "company": "Anthropic",
+      "title": "Research Engineer / Scientist,  Pretraining Alignment",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5506000008",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://job-boards.greenhouse.io/anthropic/jobs/5505465008": {
+      "company": "Anthropic",
+      "title": "Staff+ Software Engineer, Multi-Agent Systems",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5505465008",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://job-boards.greenhouse.io/anthropic/jobs/5505736008": {
+      "company": "Anthropic",
+      "title": "Staff+ Software Engineer, Safeguards Model Releases",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5505736008",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://job-boards.greenhouse.io/anthropic/jobs/5499889008": {
+      "company": "Anthropic",
+      "title": "Structural Engineer, Data Center Infrastructure",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5499889008",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://job-boards.greenhouse.io/scaleai/jobs/4761821005": {
+      "company": "Scale AI",
+      "title": "Site Reliability Engineer, Infrastructure & Security",
+      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4761821005",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://stripe.com/jobs/search?gh_jid=8404118": {
+      "company": "Stripe",
+      "title": "AI Solutions Program Manager, Finance",
+      "url": "https://stripe.com/jobs/search?gh_jid=8404118",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://stripe.com/jobs/search?gh_jid=8465328": {
+      "company": "Stripe",
+      "title": "Android Engineer, Terminal, US",
+      "url": "https://stripe.com/jobs/search?gh_jid=8465328",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://stripe.com/jobs/search?gh_jid=8464634": {
+      "company": "Stripe",
+      "title": "Design Engineer, Design AI",
+      "url": "https://stripe.com/jobs/search?gh_jid=8464634",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://stripe.com/jobs/search?gh_jid=8405750": {
+      "company": "Stripe",
+      "title": "Engineering Manager - Risk Engineering",
+      "url": "https://stripe.com/jobs/search?gh_jid=8405750",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://stripe.com/jobs/search?gh_jid=8395851": {
+      "company": "Stripe",
+      "title": "Forward Deployed AI Accelerator, Marketing",
+      "url": "https://stripe.com/jobs/search?gh_jid=8395851",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://stripe.com/jobs/search?gh_jid=8464591": {
+      "company": "Stripe",
+      "title": "Product Designer, Design AI",
+      "url": "https://stripe.com/jobs/search?gh_jid=8464591",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://stripe.com/jobs/search?gh_jid=8458015": {
+      "company": "Stripe",
+      "title": "Sales Manager, AI Startups - Grower",
+      "url": "https://stripe.com/jobs/search?gh_jid=8458015",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://stripe.com/jobs/search?gh_jid=8419657": {
+      "company": "Stripe",
+      "title": "Software Engineer, Differentiated Onboarding",
+      "url": "https://stripe.com/jobs/search?gh_jid=8419657",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://stripe.com/jobs/search?gh_jid=8318506": {
+      "company": "Stripe",
+      "title": "Software Engineer, Terminal Developer Productivity",
+      "url": "https://stripe.com/jobs/search?gh_jid=8318506",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://boards.greenhouse.io/figma/jobs/6280180004?gh_jid=6280180004": {
+      "company": "Figma",
+      "title": "Marketing Engineer, GTM",
+      "url": "https://boards.greenhouse.io/figma/jobs/6280180004?gh_jid=6280180004",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://databricks.com/company/careers/open-positions/job?gh_jid=8931449002": {
+      "company": "Databricks",
+      "title": "AI Engineer – Forward Deployed Engineering (AI FDE), U.S. Public Sector (Federal Focus)",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8931449002",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://databricks.com/company/careers/open-positions/job?gh_jid=8927855002": {
+      "company": "Databricks",
+      "title": "AVP, Field Engineering",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8927855002",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://databricks.com/company/careers/open-positions/job?gh_jid=8907990002": {
+      "company": "Databricks",
+      "title": "Delivery Solutions Architect",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8907990002",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://databricks.com/company/careers/open-positions/job?gh_jid=8969148002": {
+      "company": "Databricks",
+      "title": "Solutions Architect - Public Sector (SLED)",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8969148002",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://boards.greenhouse.io/cloudflare/jobs/8462205?gh_jid=8462205": {
+      "company": "Cloudflare",
+      "title": "Business Development Representative - Ukrainian Speaking",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8462205?gh_jid=8462205",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://boards.greenhouse.io/cloudflare/jobs/8158016?gh_jid=8158016": {
+      "company": "Cloudflare",
+      "title": "Senior Database Reliability Engineer",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8158016?gh_jid=8158016",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://boards.greenhouse.io/cloudflare/jobs/8457695?gh_jid=8457695": {
+      "company": "Cloudflare",
+      "title": "Senior Engineering Manager, Tagging & Web Performance Measurement",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8457695?gh_jid=8457695",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://boards.greenhouse.io/cloudflare/jobs/8456958?gh_jid=8456958": {
+      "company": "Cloudflare",
+      "title": "Senior Systems Engineer, Zaraz and Tagging",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8456958?gh_jid=8456958",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://boards.greenhouse.io/cloudflare/jobs/8203730?gh_jid=8203730": {
+      "company": "Cloudflare",
+      "title": "Senior Territory Account Executive, Ukraine",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8203730?gh_jid=8203730",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://job-boards.greenhouse.io/discord/jobs/8917177002": {
+      "company": "Discord",
+      "title": "Associate Commercial Counsel",
+      "url": "https://job-boards.greenhouse.io/discord/jobs/8917177002",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://job-boards.greenhouse.io/discord/jobs/8910013002": {
+      "company": "Discord",
+      "title": "Senior Machine Learning Engineer (Growth)",
+      "url": "https://job-boards.greenhouse.io/discord/jobs/8910013002",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://boards.greenhouse.io/andurilindustries/jobs/5262328007?gh_jid=5262328007": {
+      "company": "Anduril",
+      "title": "Autonomous Systems Test Engineer - Advanced Effects",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5262328007?gh_jid=5262328007",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://boards.greenhouse.io/andurilindustries/jobs/5308954007?gh_jid=5308954007": {
+      "company": "Anduril",
+      "title": "Autonomous Test Engineer - Advanced Effects",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5308954007?gh_jid=5308954007",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://boards.greenhouse.io/andurilindustries/jobs/5183431007?gh_jid=5183431007": {
+      "company": "Anduril",
+      "title": "Compute Systems Architect - Expeditionary AI/HPC Data Centers",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5183431007?gh_jid=5183431007",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://boards.greenhouse.io/andurilindustries/jobs/5314324007?gh_jid=5314324007": {
+      "company": "Anduril",
+      "title": "Electrical Design Engineer, Expeditionary Systems",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5314324007?gh_jid=5314324007",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://boards.greenhouse.io/andurilindustries/jobs/5320681007?gh_jid=5320681007": {
+      "company": "Anduril",
+      "title": "Electrical Engineer, Manufacturing Test",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5320681007?gh_jid=5320681007",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://boards.greenhouse.io/andurilindustries/jobs/5225618007?gh_jid=5225618007": {
+      "company": "Anduril",
+      "title": "Embedded Firmware Engineer, Connected Warfare",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5225618007?gh_jid=5225618007",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://boards.greenhouse.io/andurilindustries/jobs/5180703007?gh_jid=5180703007": {
+      "company": "Anduril",
+      "title": "Firmware Engineer, Connected Warfare",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5180703007?gh_jid=5180703007",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://boards.greenhouse.io/andurilindustries/jobs/5312875007?gh_jid=5312875007": {
+      "company": "Anduril",
+      "title": "Head of Operations, Software Platform",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5312875007?gh_jid=5312875007",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://boards.greenhouse.io/andurilindustries/jobs/4650972007?gh_jid=4650972007": {
+      "company": "Anduril",
+      "title": "Lead Electrical Architect - Expeditionary AI/HPC Data Centers",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/4650972007?gh_jid=4650972007",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://boards.greenhouse.io/andurilindustries/jobs/5319179007?gh_jid=5319179007": {
+      "company": "Anduril",
+      "title": "Legal Counsel, Supply Chain",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5319179007?gh_jid=5319179007",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://boards.greenhouse.io/andurilindustries/jobs/5315252007?gh_jid=5315252007": {
+      "company": "Anduril",
+      "title": "Maintenance Coordinator",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5315252007?gh_jid=5315252007",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://boards.greenhouse.io/andurilindustries/jobs/5320293007?gh_jid=5320293007": {
+      "company": "Anduril",
+      "title": "Manager, Mechanical Engineering, Altius",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5320293007?gh_jid=5320293007",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://boards.greenhouse.io/andurilindustries/jobs/5277825007?gh_jid=5277825007": {
+      "company": "Anduril",
+      "title": "Manufacturing Engineer, Fury Airframe Launch Team",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5277825007?gh_jid=5277825007",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://boards.greenhouse.io/andurilindustries/jobs/5318485007?gh_jid=5318485007": {
+      "company": "Anduril",
+      "title": "Manufacturing, Quality & Test Engineer",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5318485007?gh_jid=5318485007",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://boards.greenhouse.io/andurilindustries/jobs/5308393007?gh_jid=5308393007": {
+      "company": "Anduril",
+      "title": "Operations Associate, Corporate Technology (Rotational Program)",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5308393007?gh_jid=5308393007",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://boards.greenhouse.io/andurilindustries/jobs/5225307007?gh_jid=5225307007": {
+      "company": "Anduril",
+      "title": "Power Systems Architect,  Expeditionary AI/HPC Data Center Infrastructure",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5225307007?gh_jid=5225307007",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://boards.greenhouse.io/andurilindustries/jobs/5320928007?gh_jid=5320928007": {
+      "company": "Anduril",
+      "title": "Production Software Engineer",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5320928007?gh_jid=5320928007",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://boards.greenhouse.io/andurilindustries/jobs/5111123007?gh_jid=5111123007": {
+      "company": "Anduril",
+      "title": "Product Test Engineer",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5111123007?gh_jid=5111123007",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://boards.greenhouse.io/andurilindustries/jobs/5320448007?gh_jid=5320448007": {
+      "company": "Anduril",
+      "title": "Quality Engineer, Radar Systems",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5320448007?gh_jid=5320448007",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://boards.greenhouse.io/andurilindustries/jobs/5320683007?gh_jid=5320683007": {
+      "company": "Anduril",
+      "title": "RF Manufacturing Test Engineer",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5320683007?gh_jid=5320683007",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://boards.greenhouse.io/andurilindustries/jobs/5196757007?gh_jid=5196757007": {
+      "company": "Anduril",
+      "title": "Robotics Software Engineer - Undersea Dominance",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5196757007?gh_jid=5196757007",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://boards.greenhouse.io/andurilindustries/jobs/5251112007?gh_jid=5251112007": {
+      "company": "Anduril",
+      "title": "Senior BOM Engineer, Secure Communications",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5251112007?gh_jid=5251112007",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://boards.greenhouse.io/andurilindustries/jobs/5320247007?gh_jid=5320247007": {
+      "company": "Anduril",
+      "title": "Senior Data Operations Engineer",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5320247007?gh_jid=5320247007",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://boards.greenhouse.io/andurilindustries/jobs/5225623007?gh_jid=5225623007": {
+      "company": "Anduril",
+      "title": "Senior Firmware Engineer, Connected Warfare",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5225623007?gh_jid=5225623007",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://boards.greenhouse.io/andurilindustries/jobs/5278046007?gh_jid=5278046007": {
+      "company": "Anduril",
+      "title": "Senior Manufacturing Engineer, Fury Airframe Launch Team",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5278046007?gh_jid=5278046007",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://boards.greenhouse.io/andurilindustries/jobs/5251160007?gh_jid=5251160007": {
+      "company": "Anduril",
+      "title": "Senior NPI Supply Chain Engineer, Secure Communications",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5251160007?gh_jid=5251160007",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://boards.greenhouse.io/andurilindustries/jobs/5318988007?gh_jid=5318988007": {
+      "company": "Anduril",
+      "title": "Senior Product Manager, Supply Chain",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5318988007?gh_jid=5318988007",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://boards.greenhouse.io/andurilindustries/jobs/5320315007?gh_jid=5320315007": {
+      "company": "Anduril",
+      "title": "Senior Product Quality Engineer",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5320315007?gh_jid=5320315007",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://boards.greenhouse.io/andurilindustries/jobs/5248464007?gh_jid=5248464007": {
+      "company": "Anduril",
+      "title": "Senior Product Sourcing Engineer, Secure Communications",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5248464007?gh_jid=5248464007",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://boards.greenhouse.io/andurilindustries/jobs/5317182007?gh_jid=5317182007": {
+      "company": "Anduril",
+      "title": "Senior Reliability and Sustainment Engineer, Analytics",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5317182007?gh_jid=5317182007",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://boards.greenhouse.io/andurilindustries/jobs/5196771007?gh_jid=5196771007": {
+      "company": "Anduril",
+      "title": "Senior Robotics Engineer - Undersea Dominance",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5196771007?gh_jid=5196771007",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://boards.greenhouse.io/andurilindustries/jobs/5235779007?gh_jid=5235779007": {
+      "company": "Anduril",
+      "title": "Senior Salesforce Developer",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5235779007?gh_jid=5235779007",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://boards.greenhouse.io/andurilindustries/jobs/5280306007?gh_jid=5280306007": {
+      "company": "Anduril",
+      "title": "Senior Strategic Sourcing Engineer, Secure Communications",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5280306007?gh_jid=5280306007",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://boards.greenhouse.io/andurilindustries/jobs/5320949007?gh_jid=5320949007": {
+      "company": "Anduril",
+      "title": "Software Production Engineer, Radar Systems",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5320949007?gh_jid=5320949007",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://boards.greenhouse.io/andurilindustries/jobs/5315167007?gh_jid=5315167007": {
+      "company": "Anduril",
+      "title": "Trainer, Altius-600",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5315167007?gh_jid=5315167007",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://job-boards.greenhouse.io/reddit/jobs/8318903": {
+      "company": "Reddit",
+      "title": "Senior Android Engineer, Android Platform",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8318903",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://job-boards.greenhouse.io/reddit/jobs/8444915": {
+      "company": "Reddit",
+      "title": "Staff People Analytics Engineer",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8444915",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://job-boards.greenhouse.io/affirm/jobs/8045293003": {
+      "company": "Affirm",
+      "title": "Director, Policy & Communications Campaigns",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8045293003",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://careers.datadoghq.com/detail/8457140?gh_jid=8457140": {
+      "company": "Datadog",
+      "title": "Customer Success Associate - France",
+      "url": "https://careers.datadoghq.com/detail/8457140/?gh_jid=8457140",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://careers.datadoghq.com/detail/8443478?gh_jid=8443478": {
+      "company": "Datadog",
+      "title": "Enterprise Sales Engineer - Benelux",
+      "url": "https://careers.datadoghq.com/detail/8443478/?gh_jid=8443478",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://careers.datadoghq.com/detail/8437919?gh_jid=8437919": {
+      "company": "Datadog",
+      "title": "Sales Engineer 2 (Customer Success - German Speaking)",
+      "url": "https://careers.datadoghq.com/detail/8437919/?gh_jid=8437919",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://careers.datadoghq.com/detail/8248968?gh_jid=8248968": {
+      "company": "Datadog",
+      "title": "Senior Software Engineer - Autonomous Ops & Maintenance (ATOM)",
+      "url": "https://careers.datadoghq.com/detail/8248968/?gh_jid=8248968",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://careers.datadoghq.com/detail/4599111?gh_jid=4599111": {
+      "company": "Datadog",
+      "title": "Senior Software Engineer - Distributed Systems",
+      "url": "https://careers.datadoghq.com/detail/4599111/?gh_jid=4599111",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://careers.datadoghq.com/detail/8462830?gh_jid=8462830": {
+      "company": "Datadog",
+      "title": "Staff Software Engineer - SRE",
+      "url": "https://careers.datadoghq.com/detail/8462830/?gh_jid=8462830",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://www.coinbase.com/careers/positions/8447396?gh_jid=8447396": {
+      "company": "Coinbase",
+      "title": "Data Analytics Engineer",
+      "url": "https://www.coinbase.com/careers/positions/8447396?gh_jid=8447396",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://www.coinbase.com/careers/positions/8265721?gh_jid=8265721": {
+      "company": "Coinbase",
+      "title": "Enterprise Engineer",
+      "url": "https://www.coinbase.com/careers/positions/8265721?gh_jid=8265721",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://www.coinbase.com/careers/positions/8432019?gh_jid=8432019": {
+      "company": "Coinbase",
+      "title": "Senior Legal Operations Associate",
+      "url": "https://www.coinbase.com/careers/positions/8432019?gh_jid=8432019",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://www.coinbase.com/careers/positions/7812407?gh_jid=7812407": {
+      "company": "Coinbase",
+      "title": "Senior Software Engineer - Data Platform",
+      "url": "https://www.coinbase.com/careers/positions/7812407?gh_jid=7812407",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://www.coinbase.com/careers/positions/8414791?gh_jid=8414791": {
+      "company": "Coinbase",
+      "title": "Senior Software Engineer (Institutional, Financing)",
+      "url": "https://www.coinbase.com/careers/positions/8414791?gh_jid=8414791",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://www.coinbase.com/careers/positions/8433712?gh_jid=8433712": {
+      "company": "Coinbase",
+      "title": "Staff Software Engineer, Cash & Stablecoin",
+      "url": "https://www.coinbase.com/careers/positions/8433712?gh_jid=8433712",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://boards.greenhouse.io/robinhood/jobs/8438502?gh_jid=8438502&t=gh_src%3D": {
+      "company": "Robinhood",
+      "title": "Senior Full Stack Engineer, Credit Cards",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8438502?t=gh_src=&gh_jid=8438502",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://boards.greenhouse.io/robinhood/jobs/8464138?gh_jid=8464138&t=gh_src%3D": {
+      "company": "Robinhood",
+      "title": "Senior Performance Marketing Manager, Paid Social",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8464138?t=gh_src=&gh_jid=8464138",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://boards.greenhouse.io/robinhood/jobs/8463606?gh_jid=8463606&t=gh_src%3D": {
+      "company": "Robinhood",
+      "title": "Senior SAP (FPSL) Engineer",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8463606?t=gh_src=&gh_jid=8463606",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://boards.greenhouse.io/robinhood/jobs/8232853?gh_jid=8232853&t=gh_src%3D": {
+      "company": "Robinhood",
+      "title": "Senior Software Engineer, Prime",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8232853?t=gh_src=&gh_jid=8232853",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://job-boards.greenhouse.io/chainguard/jobs/4733720006": {
+      "company": "Chainguard",
+      "title": "Enterprise Sales Engineer - DACH",
+      "url": "https://job-boards.greenhouse.io/chainguard/jobs/4733720006",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://job-boards.greenhouse.io/chainguard/jobs/4733975006": {
+      "company": "Chainguard",
+      "title": "Software Engineer, Sustaining (Temp Employee)",
+      "url": "https://job-boards.greenhouse.io/chainguard/jobs/4733975006",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://job-boards.greenhouse.io/togetherai/jobs/5180690007": {
+      "company": "Together AI",
+      "title": "Engineering Manager, Platform Infrastructure",
+      "url": "https://job-boards.greenhouse.io/togetherai/jobs/5180690007",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://job-boards.greenhouse.io/togetherai/jobs/5192898007": {
+      "company": "Together AI",
+      "title": "Senior Product Engineer",
+      "url": "https://job-boards.greenhouse.io/togetherai/jobs/5192898007",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://jobs.lever.co/palantir/6f1680dc-3b2e-4ce5-aeb3-dacc159a874a": {
+      "company": "Palantir",
+      "title": "Support Engineer",
+      "url": "https://jobs.lever.co/palantir/6f1680dc-3b2e-4ce5-aeb3-dacc159a874a",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://jobs.ashbyhq.com/Perplexity/9c47f4ce-0928-419f-b1c2-169a8e399a81": {
+      "company": "Perplexity",
+      "title": "Applied AI Architect, Perplexity Computer (London)",
+      "url": "https://jobs.ashbyhq.com/Perplexity/9c47f4ce-0928-419f-b1c2-169a8e399a81",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://jobs.ashbyhq.com/ramp/cbdf2857-1675-4b68-8cb5-2f92a20faa75": {
+      "company": "Ramp",
+      "title": "AI Solutions Strategist",
+      "url": "https://jobs.ashbyhq.com/ramp/cbdf2857-1675-4b68-8cb5-2f92a20faa75",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://jobs.ashbyhq.com/ramp/822faa12-5483-4b4a-8b93-786a5733dbcf": {
+      "company": "Ramp",
+      "title": "Associate Channel Partner Manager | Accounting",
+      "url": "https://jobs.ashbyhq.com/ramp/822faa12-5483-4b4a-8b93-786a5733dbcf",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://jobs.ashbyhq.com/livekit/4ab8b926-c26a-4506-964c-02ebe8894493": {
+      "company": "LiveKit",
+      "title": "Senior Finance Analytics Engineer",
+      "url": "https://jobs.ashbyhq.com/livekit/4ab8b926-c26a-4506-964c-02ebe8894493",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://jobs.ashbyhq.com/inferact/74bb71b7-71a0-4fc8-a203-b752d2d03ca3": {
+      "company": "Inferact (vLLM)",
+      "title": "MTS, Full-Stack Product Engineer",
+      "url": "https://jobs.ashbyhq.com/inferact/74bb71b7-71a0-4fc8-a203-b752d2d03ca3",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://jobicy.com/jobs/168136-lead-ml-ai-platform-engineer-eu-emea-remote": {
+      "company": "SavvyMoney",
+      "title": "Lead ML/AI Platform Engineer (EU, EMEA Remote)",
+      "url": "https://jobicy.com/jobs/168136-lead-ml-ai-platform-engineer-eu-emea-remote",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://jobicy.com/jobs/159734-forward-deployed-engineer-9": {
+      "company": "Caylent",
+      "title": "Forward Deployed Engineer",
+      "url": "https://jobicy.com/jobs/159734-forward-deployed-engineer-9",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://jobicy.com/jobs/159712-growth-operations-engineer": {
+      "company": "Peerspace",
+      "title": "Growth Operations Engineer",
+      "url": "https://jobicy.com/jobs/159712-growth-operations-engineer",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://jobicy.com/jobs/159722-implementation-engineer-technology-industry": {
+      "company": "Truelogic",
+      "title": "Implementation Engineer - Technology Industry",
+      "url": "https://jobicy.com/jobs/159722-implementation-engineer-technology-industry",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://jobicy.com/jobs/159720-director-engineering-platform-2": {
+      "company": "Juniper Square",
+      "title": "Director, Engineering (Platform)",
+      "url": "https://jobicy.com/jobs/159720-director-engineering-platform-2",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://jobicy.com/jobs/159715-senior-engineer-i": {
+      "company": "CoreWeave",
+      "title": "Senior Engineer I",
+      "url": "https://jobicy.com/jobs/159715-senior-engineer-i",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://jobicy.com/jobs/159706-staff-software-engineer-product-ai": {
+      "company": "Customer.io",
+      "title": "Staff Software Engineer, Product/AI",
+      "url": "https://jobicy.com/jobs/159706-staff-software-engineer-product-ai",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://jobicy.com/jobs/159681-full-stack-engineer-8": {
+      "company": "infisical",
+      "title": "Full Stack Engineer",
+      "url": "https://jobicy.com/jobs/159681-full-stack-engineer-8",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://jobicy.com/jobs/159679-senior-full-stack-engineer-10": {
+      "company": "infisical",
+      "title": "Senior Full Stack Engineer",
+      "url": "https://jobicy.com/jobs/159679-senior-full-stack-engineer-10",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://jobicy.com/jobs/159655-senior-software-engineer-22": {
+      "company": "Goodleap",
+      "title": "Senior Software Engineer",
+      "url": "https://jobicy.com/jobs/159655-senior-software-engineer-22",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://jobicy.com/jobs/154857-senior-software-engineer-backend-kotlin": {
+      "company": "Fanatics",
+      "title": "Senior Software Engineer - Backend/Kotlin",
+      "url": "https://jobicy.com/jobs/154857-senior-software-engineer-backend-kotlin",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://jobicy.com/jobs/152648-senior-ai-engineer-voice-platform": {
+      "company": "ClickUp",
+      "title": "Senior AI Engineer, Voice Platform",
+      "url": "https://jobicy.com/jobs/152648-senior-ai-engineer-voice-platform",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://jobicy.com/jobs/154871-senior-quality-engineer-3": {
+      "company": "StackAdapt",
+      "title": "Senior Quality Engineer",
+      "url": "https://jobicy.com/jobs/154871-senior-quality-engineer-3",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://jobicy.com/jobs/154812-staff-product-engineer-canada": {
+      "company": "Ashby",
+      "title": "Staff Product Engineer - Canada",
+      "url": "https://jobicy.com/jobs/154812-staff-product-engineer-canada",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://jobicy.com/jobs/154810-senior-product-engineer-americas": {
+      "company": "Ashby",
+      "title": "Senior Product Engineer - Americas",
+      "url": "https://jobicy.com/jobs/154810-senior-product-engineer-americas",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://jobicy.com/jobs/154809-senior-product-engineer-canada": {
+      "company": "Ashby",
+      "title": "Senior Product Engineer - Canada",
+      "url": "https://jobicy.com/jobs/154809-senior-product-engineer-canada",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://jobicy.com/jobs/152627-senior-ai-engineer-multi-agent-frameworks": {
+      "company": "ClickUp",
+      "title": "Senior AI Engineer - Multi-Agent Frameworks",
+      "url": "https://jobicy.com/jobs/152627-senior-ai-engineer-multi-agent-frameworks",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://jobicy.com/jobs/152644-staff-frontend-engineer": {
+      "company": "ClickUp",
+      "title": "Staff Frontend Engineer",
+      "url": "https://jobicy.com/jobs/152644-staff-frontend-engineer",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://jobicy.com/jobs/152642-senior-frontend-engineer-2": {
+      "company": "ClickUp",
+      "title": "Senior Frontend Engineer",
+      "url": "https://jobicy.com/jobs/152642-senior-frontend-engineer-2",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://jobicy.com/jobs/148357-principal-rd-product-dvl-engineer": {
+      "company": "TE Connectivity",
+      "title": "PRINCIPAL R&D/PRODUCT DVL ENGINEER",
+      "url": "https://jobicy.com/jobs/148357-principal-rd-product-dvl-engineer",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://jobicy.com/jobs/152636-staff-ai-engineer-multi-agent-frameworks": {
+      "company": "ClickUp",
+      "title": "Staff AI Engineer - Multi-Agent Frameworks",
+      "url": "https://jobicy.com/jobs/152636-staff-ai-engineer-multi-agent-frameworks",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://jobicy.com/jobs/152630-senior-software-engineer-7": {
+      "company": "UpBound",
+      "title": "Senior Software Engineer",
+      "url": "https://jobicy.com/jobs/152630-senior-software-engineer-7",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://jobicy.com/jobs/168124-senior-genai-engineer-ai-backbone-community": {
+      "company": "Pigment",
+      "title": "Senior GenAI Engineer - AI Backbone Community",
+      "url": "https://jobicy.com/jobs/168124-senior-genai-engineer-ai-backbone-community",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://jobicy.com/jobs/168121-principal-qa-engineer-qa-manager": {
+      "company": "BTSE",
+      "title": "Principal QA Engineer/ QA Manager",
+      "url": "https://jobicy.com/jobs/168121-principal-qa-engineer-qa-manager",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://jobicy.com/jobs/168120-senior-genai-engineer": {
+      "company": "Pigment",
+      "title": "Senior GenAI Engineer",
+      "url": "https://jobicy.com/jobs/168120-senior-genai-engineer",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://jobicy.com/jobs/168118-senior-backend-software-engineer-uk": {
+      "company": "Pigment",
+      "title": "Senior Backend Software Engineer (UK)",
+      "url": "https://jobicy.com/jobs/168118-senior-backend-software-engineer-uk",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://jobicy.com/jobs/168113-arrouya-product-engineer": {
+      "company": "Silver.dev",
+      "title": "Arrouya - Product Engineer",
+      "url": "https://jobicy.com/jobs/168113-arrouya-product-engineer",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://jobicy.com/jobs/168108-wonderful-forward-deployed-engineer-monterrey-mx": {
+      "company": "Silver.dev",
+      "title": "Wonderful - Forward Deployed Engineer (Monterrey, MX)",
+      "url": "https://jobicy.com/jobs/168108-wonderful-forward-deployed-engineer-monterrey-mx",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://jobicy.com/jobs/168106-trashlab-sr-software-backend-engineer": {
+      "company": "Silver.dev",
+      "title": "TrashLab - Sr. Software Backend Engineer",
+      "url": "https://jobicy.com/jobs/168106-trashlab-sr-software-backend-engineer",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://jobicy.com/jobs/168105-carefull-sr-ai-engineer": {
+      "company": "Silver.dev",
+      "title": "Carefull - Sr. AI Engineer",
+      "url": "https://jobicy.com/jobs/168105-carefull-sr-ai-engineer",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "https://jobicy.com/jobs/168104-siena-fullstack-engineer": {
+      "company": "Silver.dev",
+      "title": "Siena - Fullstack Engineer",
+      "url": "https://jobicy.com/jobs/168104-siena-fullstack-engineer",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
     }
   },
   "sent_keys": {
-    "anthropic:::applied ai architect": {
-      "company": "Anthropic",
-      "title": "Applied AI Architect",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5476577008",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "anthropic:::research engineer cybersecurity rl": {
-      "company": "Anthropic",
-      "title": "Research Engineer, Cybersecurity RL",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5459191008",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "stripe:::business development manager agentic commerce": {
-      "company": "Stripe",
-      "title": "Business Development Manager, Agentic Commerce",
-      "url": "https://stripe.com/jobs/search?gh_jid=7524334",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "stripe:::solutions architect japan": {
-      "company": "Stripe",
-      "title": "Solutions Architect (Japan)",
-      "url": "https://stripe.com/jobs/search?gh_jid=8354754",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "databricks:::evergreen solutions architect": {
-      "company": "Databricks",
-      "title": "Evergreen Solutions Architect",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7827370002",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "databricks:::sr solutions architect customerlake": {
-      "company": "Databricks",
-      "title": "Sr. Solutions Architect (CustomerLake)",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8762366002",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "anduril:::product sourcing engineer autonomous airpower": {
-      "company": "Anduril",
-      "title": "Product Sourcing Engineer, Autonomous Airpower",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5176745007?gh_jid=5176745007",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "anduril:::senior supplier industrialization engineer composite structures": {
-      "company": "Anduril",
-      "title": "Senior Supplier Industrialization Engineer, Composite Structures",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5079841007?gh_jid=5079841007",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "anduril:::staff robotics software engineer": {
-      "company": "Anduril",
-      "title": "Staff Robotics Software Engineer",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5288674007?gh_jid=5288674007",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "datadog:::senior sales engineer": {
-      "company": "Datadog",
-      "title": "Senior Sales Engineer",
-      "url": "https://careers.datadoghq.com/detail/8334640/?gh_jid=8334640",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "elevenlabs:::full stack engineer back end leaning": {
-      "company": "Elevenlabs",
-      "title": "Full-Stack Engineer (Back-End Leaning)",
-      "url": "https://jobicy.com/jobs/154018-full-stack-engineer-back-end-leaning",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "gremlin:::senior backend engineer": {
-      "company": "Gremlin",
-      "title": "Senior Backend Engineer",
-      "url": "https://jobicy.com/jobs/152754-senior-backend-engineer-4",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "canonical:::engineering manager linux hardware enablement": {
-      "company": "Canonical",
-      "title": "Engineering Manager - Linux Hardware Enablement",
-      "url": "https://jobicy.com/jobs/148702-engineering-manager-linux-hardware-enablement",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "playson:::senior backend engineer core team": {
-      "company": "Playson",
-      "title": "Senior Backend Engineer (Core Team)",
-      "url": "https://jobicy.com/jobs/152752-senior-backend-engineer-core-team",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "reka:::member of technical staff applied ai": {
-      "company": "Reka",
-      "title": "Member of Technical Staff (Applied AI)",
-      "url": "https://jobicy.com/jobs/152763-member-of-technical-staff-applied-ai",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "dataiku:::fullstack software engineer core": {
-      "company": "Dataiku",
-      "title": "Fullstack Software Engineer - Core",
-      "url": "https://jobicy.com/jobs/152707-fullstack-software-engineer-core",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "canonical:::devices iot field engineering manager": {
-      "company": "Canonical",
-      "title": "Devices & IOT Field Engineering Manager",
-      "url": "https://jobicy.com/jobs/150274-devices-iot-field-engineering-manager-americas",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "amplitude:::senior salesforce platform engineer": {
-      "company": "Amplitude",
-      "title": "Senior Salesforce Platform Engineer",
-      "url": "https://jobicy.com/jobs/159827-senior-salesforce-platform-engineer",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "welo global:::project lion senior prompt engineer spain remote part time": {
-      "company": "Welo Global",
-      "title": "Project Lion - Senior Prompt Engineer - Spain (Remote, Part-Time)",
-      "url": "https://jobicy.com/jobs/159780-project-lion-senior-prompt-engineer-spain-remote-part-time",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "binance:::cloud ai engineer legal compliance": {
-      "company": "Binance",
-      "title": "Cloud AI Engineer (Legal & Compliance)",
-      "url": "https://jobicy.com/jobs/159740-cloud-ai-engineer-legal-compliance",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "seatgeek:::senior fullstack engineer fanx ai": {
-      "company": "SeatGeek",
-      "title": "Senior Fullstack Engineer, FanX AI",
-      "url": "https://jobicy.com/jobs/159745-senior-fullstack-engineer-fanx-ai",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "nudge:::software engineering intern server backend": {
-      "company": "Nudge",
-      "title": "Software Engineering Intern - Server (Backend)",
-      "url": "https://in.linkedin.com/jobs/view/software-engineering-intern-server-backend-at-nudge-4487658644",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "rnp tech pte:::mern full stack developer internship": {
-      "company": "RNP TECH PTE LTD",
-      "title": "MERN Full Stack Developer Internship",
-      "url": "https://in.linkedin.com/jobs/view/mern-full-stack-developer-internship-at-rnp-tech-pte-ltd-4487693154",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "nudge:::software engineering intern client mobile": {
-      "company": "Nudge",
-      "title": "Software Engineering Intern - Client (Mobile)",
-      "url": "https://in.linkedin.com/jobs/view/software-engineering-intern-client-mobile-at-nudge-4487655731",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "tiktok:::software engineer intern ads interface 2027 summer": {
-      "company": "TikTok",
-      "title": "Software Engineer Intern (Ads Interface) - 2027 Summer",
-      "url": "https://www.linkedin.com/jobs/view/software-engineer-intern-ads-interface-2027-summer-at-tiktok-4462331090",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "pt yonyou network indonesia:::software engineer intern mandarin speaker": {
-      "company": "PT Yonyou Network Indonesia",
-      "title": "Software Engineer Intern Mandarin Speaker",
-      "url": "https://id.linkedin.com/jobs/view/software-engineer-intern-mandarin-speaker-at-pt-yonyou-network-indonesia-4478416060",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "neuralink:::software engineer intern bci applications": {
-      "company": "Neuralink",
-      "title": "Software Engineer Intern, BCI Applications",
-      "url": "https://www.linkedin.com/jobs/view/software-engineer-intern-bci-applications-at-neuralink-4462353620",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "garner health:::software engineering intern": {
-      "company": "Garner Health",
-      "title": "Software Engineering Intern",
-      "url": "https://www.linkedin.com/jobs/view/software-engineering-intern-at-garner-health-4462347625",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "hdr:::software development intern": {
-      "company": "HDR",
-      "title": "Software Development Intern",
-      "url": "https://www.linkedin.com/jobs/view/software-development-intern-at-hdr-4470745405",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "hdr:::software development intern rr": {
-      "company": "HDR",
-      "title": "Software Development Intern-RR",
-      "url": "https://www.linkedin.com/jobs/view/software-development-intern-rr-at-hdr-4462342718",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "national engineerings industries:::diploma engineer": {
-      "company": "National engineerings industries Ltd",
-      "title": "Diploma engineer",
-      "url": "https://in.linkedin.com/jobs/view/diploma-engineer-4487698043",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "flexiple:::inside sales engineer trainee": {
-      "company": "Flexiple",
-      "title": "Inside Sales Engineer / Trainee",
-      "url": "https://in.linkedin.com/jobs/view/inside-sales-engineer-trainee-at-flexiple-4488813160",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "brose:::design engineer amp capacity planner plg": {
-      "company": "Brose Group",
-      "title": "Design Engineer &amp; Capacity Planner-PLG",
-      "url": "https://in.linkedin.com/jobs/view/design-engineer-amp-capacity-planner-plg-at-brose-group-4486231186",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "suiso energy:::1 lead product engineer solar inverter battery systems 2 junior electrical engineer design documentation testing 3 sales application engineer 4 admin hr executive 5 accountant": {
-      "company": "SUISO ENERGY PRIVATE LIMITED",
-      "title": "1. Lead Product Engineer – Solar, Inverter & Battery Systems 2. Junior Electrical Engineer – Design, Documentation & Testing 3. Sales Application Engineer 4. Admin & HR Executive 5. Accountant",
-      "url": "https://in.linkedin.com/jobs/view/1-lead-product-engineer-%E2%80%93-solar-inverter-battery-systems-2-junior-electrical-engineer-%E2%80%93-design-documentation-testing-3-sales-application-engineer-4-admin-hr-executive-5-accountant-at-suiso-energy-private-limited-4487130460",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "analog devices:::associate industrial engineer": {
-      "company": "Analog Devices",
-      "title": "Associate Industrial Engineer",
-      "url": "https://in.linkedin.com/jobs/view/associate-industrial-engineer-at-analog-devices-4451257319",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "nordson:::field service engineer": {
-      "company": "Nordson Corporation",
-      "title": "Field Service Engineer",
-      "url": "https://in.linkedin.com/jobs/view/field-service-engineer-at-nordson-corporation-4461647321",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "foodhub:::software engineer": {
-      "company": "Foodhub",
-      "title": "Software Engineer",
-      "url": "https://in.linkedin.com/jobs/view/software-engineer-at-foodhub-4487642651",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "flexiple:::sde i frontend react react native": {
-      "company": "Flexiple",
-      "title": "SDE I - Frontend (React + React Native)",
-      "url": "https://in.linkedin.com/jobs/view/sde-i-frontend-react-%2B-react-native-at-flexiple-4488816047",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "jobletai:::fullstack software engineer remote": {
-      "company": "Joblet-AI",
-      "title": "Fullstack Software Engineer (Remote)",
-      "url": "https://in.linkedin.com/jobs/view/fullstack-software-engineer-remote-at-joblet-ai-4487677161",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "jobgether:::backend engineer gtm engineering": {
-      "company": "Jobgether",
-      "title": "Backend Engineer – GTM Engineering",
-      "url": "https://in.linkedin.com/jobs/view/backend-engineer-%E2%80%93-gtm-engineering-at-jobgether-4487669594",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "flexiple:::sde i java": {
-      "company": "Flexiple",
-      "title": "SDE I - Java",
-      "url": "https://in.linkedin.com/jobs/view/sde-i-java-at-flexiple-4488804354",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "millerknoll:::associate software engineer salesforce": {
-      "company": "MillerKnoll",
-      "title": "Associate Software Engineer – Salesforce",
-      "url": "https://in.linkedin.com/jobs/view/associate-software-engineer-%E2%80%93-salesforce-at-millerknoll-4461985653",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "niti aide:::software development engineer sde mobile ios android with web": {
-      "company": "Niti Aide",
-      "title": "Software Development Engineer (SDE) – Mobile (iOS & Android) with Web",
-      "url": "https://in.linkedin.com/jobs/view/software-development-engineer-sde-%E2%80%93-mobile-ios-android-with-web-at-niti-aide-4487115796",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "jobgether:::gtm engineer": {
-      "company": "Jobgether",
-      "title": "GTM Engineer",
-      "url": "https://in.linkedin.com/jobs/view/gtm-engineer-at-jobgether-4487663679",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "husky:::iot software developer device engineering team husky india guindy chennai": {
-      "company": "Husky Technologies",
-      "title": "IoT Software Developer - Device Engineering Team-Husky(India) Guindy, Chennai",
-      "url": "https://in.linkedin.com/jobs/view/iot-software-developer-device-engineering-team-husky-india-guindy-chennai-at-husky-technologies-4487669946",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "rudra it networks:::web developer": {
-      "company": "Rudra IT Networks",
-      "title": "Web Developer",
-      "url": "https://in.linkedin.com/jobs/view/web-developer-at-rudra-it-networks-4487649293",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "flexiple:::sde i golang": {
-      "company": "Flexiple",
-      "title": "SDE I - Golang",
-      "url": "https://in.linkedin.com/jobs/view/sde-i-golang-at-flexiple-4488788592",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "ai vidya:::software engineer": {
-      "company": "AI Vidya",
-      "title": "Software Engineer",
-      "url": "https://in.linkedin.com/jobs/view/software-engineer-at-ai-vidya-4487116682",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "scoutit:::software engineer": {
-      "company": "Scoutit",
-      "title": "Software Engineer",
-      "url": "https://in.linkedin.com/jobs/view/software-engineer-at-scoutit-4487630657",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "ust:::developer iii software engineering net fullstack": {
-      "company": "UST",
-      "title": "Developer III - Software Engineering - .NET Fullstack",
-      "url": "https://in.linkedin.com/jobs/view/developer-iii-software-engineering-net-fullstack-at-ust-4411586387",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "truveta:::software engineer backend services": {
-      "company": "Truveta",
-      "title": "Software Engineer - Backend Services",
-      "url": "https://in.linkedin.com/jobs/view/software-engineer-backend-services-at-truveta-4434639696",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "amazon:::software development engineer time pay innovation": {
-      "company": "Amazon",
-      "title": "Software Development Engineer, Time & Pay Innovation",
-      "url": "https://in.linkedin.com/jobs/view/software-development-engineer-time-pay-innovation-at-amazon-4472450191",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "nudge:::software engineer ii sde 2 backend": {
-      "company": "Nudge",
-      "title": "Software Engineer II (SDE 2) - Backend",
-      "url": "https://in.linkedin.com/jobs/view/software-engineer-ii-sde-2-backend-at-nudge-4487670394",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "amazon:::software dev engineer ii paragon": {
-      "company": "Amazon",
-      "title": "Software Dev Engineer II, Paragon",
-      "url": "https://in.linkedin.com/jobs/view/software-dev-engineer-ii-paragon-at-amazon-4463143726",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "cisco:::senior software engineer golang microservices cloud 7 to 11 years bangalore": {
-      "company": "Cisco",
-      "title": "Senior Software Engineer | Golang, Microservices, Cloud | 7 to 11 Years | Bangalore",
-      "url": "https://in.linkedin.com/jobs/view/senior-software-engineer-golang-microservices-cloud-7-to-11-years-bangalore-at-cisco-4480871799",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "toast:::senior software engineer java full stack": {
-      "company": "Toast",
-      "title": "Senior Software Engineer – Java Full Stack",
-      "url": "https://in.linkedin.com/jobs/view/senior-software-engineer-%E2%80%93-java-full-stack-at-toast-4435174751",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "wipro:::developer l3": {
-      "company": "Wipro",
-      "title": "DEVELOPER L3",
-      "url": "https://in.linkedin.com/jobs/view/developer-l3-at-wipro-4488814431",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "ups:::senior applications developer full stack c dotnet mvc angular azure cloud": {
-      "company": "UPS",
-      "title": "Senior Applications Developer - Full Stack-C#, Dotnet, MVC, Angular, Azure Cloud",
-      "url": "https://in.linkedin.com/jobs/view/senior-applications-developer-full-stack-c%23-dotnet-mvc-angular-azure-cloud-at-ups-4457651926",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "cj olive young:::코어플랫폼유닛 back end 개발채용": {
-      "company": "CJ OLIVE YOUNG",
-      "title": "코어플랫폼유닛 Back-end 개발채용",
-      "url": "https://kr.linkedin.com/jobs/view/%EC%BD%94%EC%96%B4%ED%94%8C%EB%9E%AB%ED%8F%BC%EC%9C%A0%EB%8B%9B-back-end-%EA%B0%9C%EB%B0%9C%EC%B1%84%EC%9A%A9-at-cj-olive-young-4426596895",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "mistral:::backend engineer scalable ai platform": {
-      "company": "Mistral",
-      "title": "Backend Engineer — Scalable AI Platform",
-      "url": "https://fr.linkedin.com/jobs/view/backend-engineer-%E2%80%94-scalable-ai-platform-at-mistral-4487100822",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "hibob:::senior backend engineer croatia": {
-      "company": "HiBob",
-      "title": "Senior Backend Engineer - Croatia",
-      "url": "https://hr.linkedin.com/jobs/view/senior-backend-engineer-croatia-at-hibob-4488782368",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "albert bow:::senior backend engineer": {
-      "company": "Albert Bow",
-      "title": "Senior Backend Engineer",
-      "url": "https://uk.linkedin.com/jobs/view/senior-backend-engineer-at-albert-bow-4454545347",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "satispay:::software engineer iii backend consumer growth domain": {
-      "company": "Satispay",
-      "title": "Software Engineer III, Backend - Consumer Growth Domain",
-      "url": "https://it.linkedin.com/jobs/view/software-engineer-iii-backend-consumer-growth-domain-at-satispay-4397618704",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "satispay:::software engineer iii backend consumer payment services domain": {
-      "company": "Satispay",
-      "title": "Software Engineer III, Backend - Consumer Payment & Services Domain",
-      "url": "https://it.linkedin.com/jobs/view/software-engineer-iii-backend-consumer-payment-services-domain-at-satispay-4397629412",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "arxivar able tech spa:::senior back end developer": {
-      "company": "ARXivar - ABLE TECH S.P.A.",
-      "title": "SENIOR BACK END DEVELOPER",
-      "url": "https://it.linkedin.com/jobs/view/senior-back-end-developer-at-arxivar-able-tech-s-p-a-4464533129",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "classera:::backend developer engineer omani nationals only": {
-      "company": "Classera",
-      "title": "Backend Developer Engineer – Omani Nationals Only",
-      "url": "https://om.linkedin.com/jobs/view/backend-developer-engineer-%E2%80%93-omani-nationals-only-at-classera-4486682715",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "halbex:::full stack developer core technology team": {
-      "company": "Halbex",
-      "title": "Full-Stack Developer – Core Technology Team",
-      "url": "https://in.linkedin.com/jobs/view/full-stack-developer-%E2%80%93-core-technology-team-at-halbex-4486680743",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "onemagnify:::full stack developer": {
-      "company": "OneMagnify",
-      "title": "Full Stack Developer",
-      "url": "https://in.linkedin.com/jobs/view/full-stack-developer-at-onemagnify-4487103424",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "flexiple:::software engineer full stack": {
-      "company": "Flexiple",
-      "title": "Software Engineer (Full Stack)",
-      "url": "https://in.linkedin.com/jobs/view/software-engineer-full-stack-at-flexiple-4488796289",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "welatino traveltech llp:::full stack developer next js": {
-      "company": "Welatino Traveltech LLP",
-      "title": "Full Stack Developer (Next.js)",
-      "url": "https://in.linkedin.com/jobs/view/full-stack-developer-next-js-at-welatino-traveltech-llp-4486556213",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "dodge construction network:::senior full stack software engineer": {
-      "company": "Dodge Construction Network",
-      "title": "Senior Full-Stack Software Engineer",
-      "url": "https://in.linkedin.com/jobs/view/senior-full-stack-software-engineer-at-dodge-construction-network-4488768813",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "gitlab:::senior backend engineer india": {
-      "company": "GitLab",
-      "title": "Senior Backend Engineer, India",
-      "url": "https://in.linkedin.com/jobs/view/senior-backend-engineer-india-at-gitlab-4454831107",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "globallogic:::sr java developer irc300496": {
-      "company": "GlobalLogic",
-      "title": "Sr. Java Developer IRC300496",
-      "url": "https://in.linkedin.com/jobs/view/sr-java-developer-irc300496-at-globallogic-4453522911",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "wells fargo:::senior specialty software engineer java e trading": {
-      "company": "Wells Fargo",
-      "title": "Senior Specialty Software Engineer - Java, E-Trading",
-      "url": "https://in.linkedin.com/jobs/view/senior-specialty-software-engineer-java-e-trading-at-wells-fargo-4472094548",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "thermo fisher scientific:::sr systems java developer": {
-      "company": "Thermo Fisher Scientific",
-      "title": "Sr. Systems Java Developer",
-      "url": "https://in.linkedin.com/jobs/view/sr-systems-java-developer-at-thermo-fisher-scientific-4486683839",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "satispay:::senior backend software engineer core domain": {
-      "company": "Satispay",
-      "title": "Senior Backend Software Engineer - Core Domain",
-      "url": "https://it.linkedin.com/jobs/view/senior-backend-software-engineer-core-domain-at-satispay-4386895217",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "andpad vietnam:::senior golang developer backend aws mysql": {
-      "company": "ANDPAD VietNam",
-      "title": "Senior Golang Developer (Backend, AWS, MySQL)",
-      "url": "https://vn.linkedin.com/jobs/view/senior-golang-developer-backend-aws-mysql-at-andpad-vietnam-4408656418",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "whatnot:::senior backend engineer international engineering": {
-      "company": "Whatnot",
-      "title": "Senior Backend Engineer, International Engineering",
-      "url": "https://pl.linkedin.com/jobs/view/senior-backend-engineer-international-engineering-at-whatnot-4425874920",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
-    "vortech service company:::senior java engineer backend": {
-      "company": "VORTECH SERVICE COMPANY LIMITED",
-      "title": "Senior Java Engineer (Backend)",
-      "url": "https://vn.linkedin.com/jobs/view/senior-java-engineer-backend-at-vortech-service-company-limited-4487671971",
-      "last_sent": "2026-11-09T08:28:54.927251+00:00",
-      "first_seen": "2026-11-09T08:28:54.927251+00:00"
-    },
     "anthropic:::ai outcomes manager enterprise tech": {
       "company": "Anthropic",
       "title": "AI Outcomes Manager, Enterprise Tech",
@@ -53905,6 +53695,902 @@
       "url": "https://in.linkedin.com/jobs/view/web-development-intern-at-thinknovaa-4497428072",
       "last_sent": "2026-12-08T12:06:14.560833+00:00",
       "first_seen": "2026-12-08T12:06:14.560833+00:00"
+    },
+    "anthropic:::hardware systems engineer signal integrity": {
+      "company": "Anthropic",
+      "title": "Hardware Systems Engineer, Signal Integrity",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5505954008",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "anthropic:::hardware systems engineer thermal": {
+      "company": "Anthropic",
+      "title": "Hardware Systems Engineer, Thermal",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5505796008",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "anthropic:::head of training and curriculum": {
+      "company": "Anthropic",
+      "title": "Head of Training and Curriculum",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5505078008",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "anthropic:::integrations engineer gtm systems": {
+      "company": "Anthropic",
+      "title": "Integrations Engineer, GTM Systems",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5420994008",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "anthropic:::internal mobility partner": {
+      "company": "Anthropic",
+      "title": "Internal Mobility Partner",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5498426008",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "anthropic:::manager compute infrastructure procurement operations equipment lease administration": {
+      "company": "Anthropic",
+      "title": "Manager, Compute Infrastructure Procurement Operations - Equipment Lease Administration",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5502282008",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "anthropic:::manufacturing engineer": {
+      "company": "Anthropic",
+      "title": "Manufacturing Engineer",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5399162008",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "anthropic:::research engineer scientist pretraining alignment": {
+      "company": "Anthropic",
+      "title": "Research Engineer / Scientist,  Pretraining Alignment",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5506000008",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "anthropic:::staff software engineer multi agent systems": {
+      "company": "Anthropic",
+      "title": "Staff+ Software Engineer, Multi-Agent Systems",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5505465008",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "anthropic:::staff software engineer safeguards model releases": {
+      "company": "Anthropic",
+      "title": "Staff+ Software Engineer, Safeguards Model Releases",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5505736008",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "anthropic:::structural engineer data center infrastructure": {
+      "company": "Anthropic",
+      "title": "Structural Engineer, Data Center Infrastructure",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5499889008",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "scale ai:::site reliability engineer infrastructure security": {
+      "company": "Scale AI",
+      "title": "Site Reliability Engineer, Infrastructure & Security",
+      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4761821005",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "stripe:::ai solutions program manager finance": {
+      "company": "Stripe",
+      "title": "AI Solutions Program Manager, Finance",
+      "url": "https://stripe.com/jobs/search?gh_jid=8404118",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "stripe:::android engineer terminal us": {
+      "company": "Stripe",
+      "title": "Android Engineer, Terminal, US",
+      "url": "https://stripe.com/jobs/search?gh_jid=8465328",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "stripe:::design engineer design ai": {
+      "company": "Stripe",
+      "title": "Design Engineer, Design AI",
+      "url": "https://stripe.com/jobs/search?gh_jid=8464634",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "stripe:::engineering manager risk engineering": {
+      "company": "Stripe",
+      "title": "Engineering Manager - Risk Engineering",
+      "url": "https://stripe.com/jobs/search?gh_jid=8405750",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "stripe:::forward deployed ai accelerator marketing": {
+      "company": "Stripe",
+      "title": "Forward Deployed AI Accelerator, Marketing",
+      "url": "https://stripe.com/jobs/search?gh_jid=8395851",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "stripe:::product designer design ai": {
+      "company": "Stripe",
+      "title": "Product Designer, Design AI",
+      "url": "https://stripe.com/jobs/search?gh_jid=8464591",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "stripe:::sales manager ai startups grower": {
+      "company": "Stripe",
+      "title": "Sales Manager, AI Startups - Grower",
+      "url": "https://stripe.com/jobs/search?gh_jid=8458015",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "stripe:::software engineer differentiated onboarding": {
+      "company": "Stripe",
+      "title": "Software Engineer, Differentiated Onboarding",
+      "url": "https://stripe.com/jobs/search?gh_jid=8419657",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "stripe:::software engineer terminal developer productivity": {
+      "company": "Stripe",
+      "title": "Software Engineer, Terminal Developer Productivity",
+      "url": "https://stripe.com/jobs/search?gh_jid=8318506",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "figma:::marketing engineer gtm": {
+      "company": "Figma",
+      "title": "Marketing Engineer, GTM",
+      "url": "https://boards.greenhouse.io/figma/jobs/6280180004?gh_jid=6280180004",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "databricks:::ai engineer forward deployed engineering ai fde u s public sector federal focus": {
+      "company": "Databricks",
+      "title": "AI Engineer – Forward Deployed Engineering (AI FDE), U.S. Public Sector (Federal Focus)",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8931449002",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "databricks:::avp field engineering": {
+      "company": "Databricks",
+      "title": "AVP, Field Engineering",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8927855002",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "databricks:::delivery solutions architect": {
+      "company": "Databricks",
+      "title": "Delivery Solutions Architect",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8907990002",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "databricks:::solutions architect public sector sled": {
+      "company": "Databricks",
+      "title": "Solutions Architect - Public Sector (SLED)",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8969148002",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "cloudflare:::business development representative ukrainian speaking": {
+      "company": "Cloudflare",
+      "title": "Business Development Representative - Ukrainian Speaking",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8462205?gh_jid=8462205",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "cloudflare:::senior database reliability engineer": {
+      "company": "Cloudflare",
+      "title": "Senior Database Reliability Engineer",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8158016?gh_jid=8158016",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "cloudflare:::senior engineering manager tagging web performance measurement": {
+      "company": "Cloudflare",
+      "title": "Senior Engineering Manager, Tagging & Web Performance Measurement",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8457695?gh_jid=8457695",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "cloudflare:::senior systems engineer zaraz and tagging": {
+      "company": "Cloudflare",
+      "title": "Senior Systems Engineer, Zaraz and Tagging",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8456958?gh_jid=8456958",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "cloudflare:::senior territory account executive ukraine": {
+      "company": "Cloudflare",
+      "title": "Senior Territory Account Executive, Ukraine",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8203730?gh_jid=8203730",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "discord:::associate commercial counsel": {
+      "company": "Discord",
+      "title": "Associate Commercial Counsel",
+      "url": "https://job-boards.greenhouse.io/discord/jobs/8917177002",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "discord:::senior machine learning engineer growth": {
+      "company": "Discord",
+      "title": "Senior Machine Learning Engineer (Growth)",
+      "url": "https://job-boards.greenhouse.io/discord/jobs/8910013002",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "anduril:::autonomous systems test engineer advanced effects": {
+      "company": "Anduril",
+      "title": "Autonomous Systems Test Engineer - Advanced Effects",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5262328007?gh_jid=5262328007",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "anduril:::autonomous test engineer advanced effects": {
+      "company": "Anduril",
+      "title": "Autonomous Test Engineer - Advanced Effects",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5308954007?gh_jid=5308954007",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "anduril:::compute systems architect expeditionary ai hpc data centers": {
+      "company": "Anduril",
+      "title": "Compute Systems Architect - Expeditionary AI/HPC Data Centers",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5183431007?gh_jid=5183431007",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "anduril:::electrical design engineer expeditionary systems": {
+      "company": "Anduril",
+      "title": "Electrical Design Engineer, Expeditionary Systems",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5314324007?gh_jid=5314324007",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "anduril:::electrical engineer manufacturing test": {
+      "company": "Anduril",
+      "title": "Electrical Engineer, Manufacturing Test",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5320681007?gh_jid=5320681007",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "anduril:::embedded firmware engineer connected warfare": {
+      "company": "Anduril",
+      "title": "Embedded Firmware Engineer, Connected Warfare",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5225618007?gh_jid=5225618007",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "anduril:::firmware engineer connected warfare": {
+      "company": "Anduril",
+      "title": "Firmware Engineer, Connected Warfare",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5180703007?gh_jid=5180703007",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "anduril:::head of operations software platform": {
+      "company": "Anduril",
+      "title": "Head of Operations, Software Platform",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5312875007?gh_jid=5312875007",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "anduril:::lead electrical architect expeditionary ai hpc data centers": {
+      "company": "Anduril",
+      "title": "Lead Electrical Architect - Expeditionary AI/HPC Data Centers",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/4650972007?gh_jid=4650972007",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "anduril:::legal counsel supply chain": {
+      "company": "Anduril",
+      "title": "Legal Counsel, Supply Chain",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5319179007?gh_jid=5319179007",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "anduril:::maintenance coordinator": {
+      "company": "Anduril",
+      "title": "Maintenance Coordinator",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5315252007?gh_jid=5315252007",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "anduril:::manager mechanical engineering altius": {
+      "company": "Anduril",
+      "title": "Manager, Mechanical Engineering, Altius",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5320293007?gh_jid=5320293007",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "anduril:::manufacturing engineer fury airframe launch team": {
+      "company": "Anduril",
+      "title": "Manufacturing Engineer, Fury Airframe Launch Team",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5277825007?gh_jid=5277825007",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "anduril:::manufacturing quality test engineer": {
+      "company": "Anduril",
+      "title": "Manufacturing, Quality & Test Engineer",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5318485007?gh_jid=5318485007",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "anduril:::operations associate corporate technology rotational program": {
+      "company": "Anduril",
+      "title": "Operations Associate, Corporate Technology (Rotational Program)",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5308393007?gh_jid=5308393007",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "anduril:::power systems architect expeditionary ai hpc data center infrastructure": {
+      "company": "Anduril",
+      "title": "Power Systems Architect,  Expeditionary AI/HPC Data Center Infrastructure",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5225307007?gh_jid=5225307007",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "anduril:::production software engineer": {
+      "company": "Anduril",
+      "title": "Production Software Engineer",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5320928007?gh_jid=5320928007",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "anduril:::product test engineer": {
+      "company": "Anduril",
+      "title": "Product Test Engineer",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5111123007?gh_jid=5111123007",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "anduril:::quality engineer radar systems": {
+      "company": "Anduril",
+      "title": "Quality Engineer, Radar Systems",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5320448007?gh_jid=5320448007",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "anduril:::rf manufacturing test engineer": {
+      "company": "Anduril",
+      "title": "RF Manufacturing Test Engineer",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5320683007?gh_jid=5320683007",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "anduril:::robotics software engineer undersea dominance": {
+      "company": "Anduril",
+      "title": "Robotics Software Engineer - Undersea Dominance",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5196757007?gh_jid=5196757007",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "anduril:::senior bom engineer secure communications": {
+      "company": "Anduril",
+      "title": "Senior BOM Engineer, Secure Communications",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5251112007?gh_jid=5251112007",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "anduril:::senior data operations engineer": {
+      "company": "Anduril",
+      "title": "Senior Data Operations Engineer",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5320247007?gh_jid=5320247007",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "anduril:::senior firmware engineer connected warfare": {
+      "company": "Anduril",
+      "title": "Senior Firmware Engineer, Connected Warfare",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5225623007?gh_jid=5225623007",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "anduril:::senior manufacturing engineer fury airframe launch team": {
+      "company": "Anduril",
+      "title": "Senior Manufacturing Engineer, Fury Airframe Launch Team",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5278046007?gh_jid=5278046007",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "anduril:::senior npi supply chain engineer secure communications": {
+      "company": "Anduril",
+      "title": "Senior NPI Supply Chain Engineer, Secure Communications",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5251160007?gh_jid=5251160007",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "anduril:::senior product manager supply chain": {
+      "company": "Anduril",
+      "title": "Senior Product Manager, Supply Chain",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5318988007?gh_jid=5318988007",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "anduril:::senior product quality engineer": {
+      "company": "Anduril",
+      "title": "Senior Product Quality Engineer",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5320315007?gh_jid=5320315007",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "anduril:::senior product sourcing engineer secure communications": {
+      "company": "Anduril",
+      "title": "Senior Product Sourcing Engineer, Secure Communications",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5248464007?gh_jid=5248464007",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "anduril:::senior reliability and sustainment engineer analytics": {
+      "company": "Anduril",
+      "title": "Senior Reliability and Sustainment Engineer, Analytics",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5317182007?gh_jid=5317182007",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "anduril:::senior robotics engineer undersea dominance": {
+      "company": "Anduril",
+      "title": "Senior Robotics Engineer - Undersea Dominance",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5196771007?gh_jid=5196771007",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "anduril:::senior salesforce developer": {
+      "company": "Anduril",
+      "title": "Senior Salesforce Developer",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5235779007?gh_jid=5235779007",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "anduril:::senior strategic sourcing engineer secure communications": {
+      "company": "Anduril",
+      "title": "Senior Strategic Sourcing Engineer, Secure Communications",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5280306007?gh_jid=5280306007",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "anduril:::software production engineer radar systems": {
+      "company": "Anduril",
+      "title": "Software Production Engineer, Radar Systems",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5320949007?gh_jid=5320949007",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "anduril:::trainer altius 600": {
+      "company": "Anduril",
+      "title": "Trainer, Altius-600",
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5315167007?gh_jid=5315167007",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "reddit:::senior android engineer android platform": {
+      "company": "Reddit",
+      "title": "Senior Android Engineer, Android Platform",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8318903",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "reddit:::staff people analytics engineer": {
+      "company": "Reddit",
+      "title": "Staff People Analytics Engineer",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8444915",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "affirm:::director policy communications campaigns": {
+      "company": "Affirm",
+      "title": "Director, Policy & Communications Campaigns",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8045293003",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "datadog:::customer success associate france": {
+      "company": "Datadog",
+      "title": "Customer Success Associate - France",
+      "url": "https://careers.datadoghq.com/detail/8457140/?gh_jid=8457140",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "datadog:::enterprise sales engineer benelux": {
+      "company": "Datadog",
+      "title": "Enterprise Sales Engineer - Benelux",
+      "url": "https://careers.datadoghq.com/detail/8443478/?gh_jid=8443478",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "datadog:::sales engineer 2 customer success german speaking": {
+      "company": "Datadog",
+      "title": "Sales Engineer 2 (Customer Success - German Speaking)",
+      "url": "https://careers.datadoghq.com/detail/8437919/?gh_jid=8437919",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "datadog:::senior software engineer autonomous ops maintenance atom": {
+      "company": "Datadog",
+      "title": "Senior Software Engineer - Autonomous Ops & Maintenance (ATOM)",
+      "url": "https://careers.datadoghq.com/detail/8248968/?gh_jid=8248968",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "datadog:::senior software engineer distributed systems": {
+      "company": "Datadog",
+      "title": "Senior Software Engineer - Distributed Systems",
+      "url": "https://careers.datadoghq.com/detail/4599111/?gh_jid=4599111",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "datadog:::staff software engineer sre": {
+      "company": "Datadog",
+      "title": "Staff Software Engineer - SRE",
+      "url": "https://careers.datadoghq.com/detail/8462830/?gh_jid=8462830",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "coinbase:::data analytics engineer": {
+      "company": "Coinbase",
+      "title": "Data Analytics Engineer",
+      "url": "https://www.coinbase.com/careers/positions/8447396?gh_jid=8447396",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "coinbase:::enterprise engineer": {
+      "company": "Coinbase",
+      "title": "Enterprise Engineer",
+      "url": "https://www.coinbase.com/careers/positions/8265721?gh_jid=8265721",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "coinbase:::senior legal operations associate": {
+      "company": "Coinbase",
+      "title": "Senior Legal Operations Associate",
+      "url": "https://www.coinbase.com/careers/positions/8432019?gh_jid=8432019",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "coinbase:::senior software engineer data platform": {
+      "company": "Coinbase",
+      "title": "Senior Software Engineer - Data Platform",
+      "url": "https://www.coinbase.com/careers/positions/7812407?gh_jid=7812407",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "coinbase:::senior software engineer institutional financing": {
+      "company": "Coinbase",
+      "title": "Senior Software Engineer (Institutional, Financing)",
+      "url": "https://www.coinbase.com/careers/positions/8414791?gh_jid=8414791",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "coinbase:::staff software engineer cash stablecoin": {
+      "company": "Coinbase",
+      "title": "Staff Software Engineer, Cash & Stablecoin",
+      "url": "https://www.coinbase.com/careers/positions/8433712?gh_jid=8433712",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "robinhood:::senior full stack engineer credit cards": {
+      "company": "Robinhood",
+      "title": "Senior Full Stack Engineer, Credit Cards",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8438502?t=gh_src=&gh_jid=8438502",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "robinhood:::senior performance marketing manager paid social": {
+      "company": "Robinhood",
+      "title": "Senior Performance Marketing Manager, Paid Social",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8464138?t=gh_src=&gh_jid=8464138",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "robinhood:::senior sap fpsl engineer": {
+      "company": "Robinhood",
+      "title": "Senior SAP (FPSL) Engineer",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8463606?t=gh_src=&gh_jid=8463606",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "robinhood:::senior software engineer prime": {
+      "company": "Robinhood",
+      "title": "Senior Software Engineer, Prime",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8232853?t=gh_src=&gh_jid=8232853",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "chainguard:::enterprise sales engineer dach": {
+      "company": "Chainguard",
+      "title": "Enterprise Sales Engineer - DACH",
+      "url": "https://job-boards.greenhouse.io/chainguard/jobs/4733720006",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "chainguard:::software engineer sustaining temp employee": {
+      "company": "Chainguard",
+      "title": "Software Engineer, Sustaining (Temp Employee)",
+      "url": "https://job-boards.greenhouse.io/chainguard/jobs/4733975006",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "together ai:::engineering manager platform infrastructure": {
+      "company": "Together AI",
+      "title": "Engineering Manager, Platform Infrastructure",
+      "url": "https://job-boards.greenhouse.io/togetherai/jobs/5180690007",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "together ai:::senior product engineer": {
+      "company": "Together AI",
+      "title": "Senior Product Engineer",
+      "url": "https://job-boards.greenhouse.io/togetherai/jobs/5192898007",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "palantir:::support engineer": {
+      "company": "Palantir",
+      "title": "Support Engineer",
+      "url": "https://jobs.lever.co/palantir/6f1680dc-3b2e-4ce5-aeb3-dacc159a874a",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "perplexity:::applied ai architect perplexity computer london": {
+      "company": "Perplexity",
+      "title": "Applied AI Architect, Perplexity Computer (London)",
+      "url": "https://jobs.ashbyhq.com/Perplexity/9c47f4ce-0928-419f-b1c2-169a8e399a81",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "ramp:::ai solutions strategist": {
+      "company": "Ramp",
+      "title": "AI Solutions Strategist",
+      "url": "https://jobs.ashbyhq.com/ramp/cbdf2857-1675-4b68-8cb5-2f92a20faa75",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "ramp:::associate channel partner manager accounting": {
+      "company": "Ramp",
+      "title": "Associate Channel Partner Manager | Accounting",
+      "url": "https://jobs.ashbyhq.com/ramp/822faa12-5483-4b4a-8b93-786a5733dbcf",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "livekit:::senior finance analytics engineer": {
+      "company": "LiveKit",
+      "title": "Senior Finance Analytics Engineer",
+      "url": "https://jobs.ashbyhq.com/livekit/4ab8b926-c26a-4506-964c-02ebe8894493",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "inferact vllm:::mts full stack product engineer": {
+      "company": "Inferact (vLLM)",
+      "title": "MTS, Full-Stack Product Engineer",
+      "url": "https://jobs.ashbyhq.com/inferact/74bb71b7-71a0-4fc8-a203-b752d2d03ca3",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "savvymoney:::lead ml ai platform engineer eu emea remote": {
+      "company": "SavvyMoney",
+      "title": "Lead ML/AI Platform Engineer (EU, EMEA Remote)",
+      "url": "https://jobicy.com/jobs/168136-lead-ml-ai-platform-engineer-eu-emea-remote",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "caylent:::forward deployed engineer": {
+      "company": "Caylent",
+      "title": "Forward Deployed Engineer",
+      "url": "https://jobicy.com/jobs/159734-forward-deployed-engineer-9",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "peerspace:::growth operations engineer": {
+      "company": "Peerspace",
+      "title": "Growth Operations Engineer",
+      "url": "https://jobicy.com/jobs/159712-growth-operations-engineer",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "truelogic:::implementation engineer technology industry": {
+      "company": "Truelogic",
+      "title": "Implementation Engineer - Technology Industry",
+      "url": "https://jobicy.com/jobs/159722-implementation-engineer-technology-industry",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "juniper square:::director engineering platform": {
+      "company": "Juniper Square",
+      "title": "Director, Engineering (Platform)",
+      "url": "https://jobicy.com/jobs/159720-director-engineering-platform-2",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "coreweave:::senior engineer i": {
+      "company": "CoreWeave",
+      "title": "Senior Engineer I",
+      "url": "https://jobicy.com/jobs/159715-senior-engineer-i",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "customerio:::staff software engineer product ai": {
+      "company": "Customer.io",
+      "title": "Staff Software Engineer, Product/AI",
+      "url": "https://jobicy.com/jobs/159706-staff-software-engineer-product-ai",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "infisical:::full stack engineer": {
+      "company": "infisical",
+      "title": "Full Stack Engineer",
+      "url": "https://jobicy.com/jobs/159681-full-stack-engineer-8",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "infisical:::senior full stack engineer": {
+      "company": "infisical",
+      "title": "Senior Full Stack Engineer",
+      "url": "https://jobicy.com/jobs/159679-senior-full-stack-engineer-10",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "goodleap:::senior software engineer": {
+      "company": "Goodleap",
+      "title": "Senior Software Engineer",
+      "url": "https://jobicy.com/jobs/159655-senior-software-engineer-22",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "fanatics:::senior software engineer backend kotlin": {
+      "company": "Fanatics",
+      "title": "Senior Software Engineer - Backend/Kotlin",
+      "url": "https://jobicy.com/jobs/154857-senior-software-engineer-backend-kotlin",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "clickup:::senior ai engineer voice platform": {
+      "company": "ClickUp",
+      "title": "Senior AI Engineer, Voice Platform",
+      "url": "https://jobicy.com/jobs/152648-senior-ai-engineer-voice-platform",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "stackadapt:::senior quality engineer": {
+      "company": "StackAdapt",
+      "title": "Senior Quality Engineer",
+      "url": "https://jobicy.com/jobs/154871-senior-quality-engineer-3",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "ashby:::staff product engineer canada": {
+      "company": "Ashby",
+      "title": "Staff Product Engineer - Canada",
+      "url": "https://jobicy.com/jobs/154812-staff-product-engineer-canada",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "ashby:::senior product engineer americas": {
+      "company": "Ashby",
+      "title": "Senior Product Engineer - Americas",
+      "url": "https://jobicy.com/jobs/154810-senior-product-engineer-americas",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "ashby:::senior product engineer canada": {
+      "company": "Ashby",
+      "title": "Senior Product Engineer - Canada",
+      "url": "https://jobicy.com/jobs/154809-senior-product-engineer-canada",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "clickup:::senior ai engineer multi agent frameworks": {
+      "company": "ClickUp",
+      "title": "Senior AI Engineer - Multi-Agent Frameworks",
+      "url": "https://jobicy.com/jobs/152627-senior-ai-engineer-multi-agent-frameworks",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "clickup:::staff frontend engineer": {
+      "company": "ClickUp",
+      "title": "Staff Frontend Engineer",
+      "url": "https://jobicy.com/jobs/152644-staff-frontend-engineer",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "clickup:::senior frontend engineer": {
+      "company": "ClickUp",
+      "title": "Senior Frontend Engineer",
+      "url": "https://jobicy.com/jobs/152642-senior-frontend-engineer-2",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "te connectivity:::principal r d product dvl engineer": {
+      "company": "TE Connectivity",
+      "title": "PRINCIPAL R&D/PRODUCT DVL ENGINEER",
+      "url": "https://jobicy.com/jobs/148357-principal-rd-product-dvl-engineer",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "clickup:::staff ai engineer multi agent frameworks": {
+      "company": "ClickUp",
+      "title": "Staff AI Engineer - Multi-Agent Frameworks",
+      "url": "https://jobicy.com/jobs/152636-staff-ai-engineer-multi-agent-frameworks",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "upbound:::senior software engineer": {
+      "company": "UpBound",
+      "title": "Senior Software Engineer",
+      "url": "https://jobicy.com/jobs/152630-senior-software-engineer-7",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "pigment:::senior genai engineer ai backbone community": {
+      "company": "Pigment",
+      "title": "Senior GenAI Engineer - AI Backbone Community",
+      "url": "https://jobicy.com/jobs/168124-senior-genai-engineer-ai-backbone-community",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "btse:::principal qa engineer qa manager": {
+      "company": "BTSE",
+      "title": "Principal QA Engineer/ QA Manager",
+      "url": "https://jobicy.com/jobs/168121-principal-qa-engineer-qa-manager",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "pigment:::senior genai engineer": {
+      "company": "Pigment",
+      "title": "Senior GenAI Engineer",
+      "url": "https://jobicy.com/jobs/168120-senior-genai-engineer",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "pigment:::senior backend software engineer uk": {
+      "company": "Pigment",
+      "title": "Senior Backend Software Engineer (UK)",
+      "url": "https://jobicy.com/jobs/168118-senior-backend-software-engineer-uk",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "silverdev:::arrouya product engineer": {
+      "company": "Silver.dev",
+      "title": "Arrouya - Product Engineer",
+      "url": "https://jobicy.com/jobs/168113-arrouya-product-engineer",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "silverdev:::wonderful forward deployed engineer monterrey mx": {
+      "company": "Silver.dev",
+      "title": "Wonderful - Forward Deployed Engineer (Monterrey, MX)",
+      "url": "https://jobicy.com/jobs/168108-wonderful-forward-deployed-engineer-monterrey-mx",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "silverdev:::trashlab sr software backend engineer": {
+      "company": "Silver.dev",
+      "title": "TrashLab - Sr. Software Backend Engineer",
+      "url": "https://jobicy.com/jobs/168106-trashlab-sr-software-backend-engineer",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "silverdev:::carefull sr ai engineer": {
+      "company": "Silver.dev",
+      "title": "Carefull - Sr. AI Engineer",
+      "url": "https://jobicy.com/jobs/168105-carefull-sr-ai-engineer",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
+    },
+    "silverdev:::siena fullstack engineer": {
+      "company": "Silver.dev",
+      "title": "Siena - Fullstack Engineer",
+      "url": "https://jobicy.com/jobs/168104-siena-fullstack-engineer",
+      "last_sent": "2026-12-09T13:14:24.664162+00:00",
+      "first_seen": "2026-12-09T13:14:24.664162+00:00"
     }
   }
 }
