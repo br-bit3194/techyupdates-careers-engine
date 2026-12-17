@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "last_updated": "2026-12-16T12:43:50.420506+00:00",
-  "total_sent_urls": 4664,
-  "total_sent_keys": 4653,
+  "last_updated": "2026-12-17T07:34:08.651153+00:00",
+  "total_sent_urls": 4720,
+  "total_sent_keys": 4709,
   "sent_urls": {
     "https://job-boards.greenhouse.io/anthropic/jobs/5484035008": {
       "company": "Anthropic",
@@ -32651,6 +32651,398 @@
       "url": "https://jobicy.com/jobs/155357-senior-forward-deployed-engineer-2",
       "last_sent": "2026-12-16T12:43:50.420506+00:00",
       "first_seen": "2026-12-16T12:43:50.420506+00:00"
+    },
+    "https://jobs.lever.co/palantir/a20e5085-3a36-497e-bf09-11de7f3cb87e": {
+      "company": "Palantir",
+      "title": "Forward Deployed Software Engineer - Commercial",
+      "url": "https://jobs.lever.co/palantir/a20e5085-3a36-497e-bf09-11de7f3cb87e",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "https://jobs.ashbyhq.com/ramp/59d37975-3e84-4d55-adb7-11dccf97ad88": {
+      "company": "Ramp",
+      "title": "Sales Development Representative | New Grad",
+      "url": "https://jobs.ashbyhq.com/ramp/59d37975-3e84-4d55-adb7-11dccf97ad88",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "https://jobs.ashbyhq.com/benchling/23329cd4-9160-4ada-ae28-ce45449a2618": {
+      "company": "Benchling",
+      "title": "Software Engineer, Cloud Infrastructure",
+      "url": "https://jobs.ashbyhq.com/benchling/23329cd4-9160-4ada-ae28-ce45449a2618",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "https://jobs.ashbyhq.com/modal/31781946-f257-4256-a557-c6f12a72c281": {
+      "company": "Modal",
+      "title": "GTM Associate",
+      "url": "https://jobs.ashbyhq.com/modal/31781946-f257-4256-a557-c6f12a72c281",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "https://jobs.ashbyhq.com/cohere/4c4ca464-3613-4d3d-96e1-980dc4f6e6c8": {
+      "company": "Cohere",
+      "title": "Forward Deployed Engineer - Product Infra",
+      "url": "https://jobs.ashbyhq.com/cohere/4c4ca464-3613-4d3d-96e1-980dc4f6e6c8",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "https://jobs.ashbyhq.com/langchain/6f32998b-111c-447b-b593-2b64c7de245d": {
+      "company": "LangChain",
+      "title": "Senior Backend Engineer, Enterprise Readiness & Identity",
+      "url": "https://jobs.ashbyhq.com/langchain/6f32998b-111c-447b-b593-2b64c7de245d",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "https://jobs.ashbyhq.com/langchain/e4fc356c-e018-4356-8691-5e273d3b6208": {
+      "company": "LangChain",
+      "title": "Senior Frontend Engineer, Enterprise Readiness & Identity",
+      "url": "https://jobs.ashbyhq.com/langchain/e4fc356c-e018-4356-8691-5e273d3b6208",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "https://www.workatastartup.com/jobs/130698": {
+      "company": "Statular (YC S23)",
+      "title": "Founding Engineer",
+      "url": "https://www.workatastartup.com/jobs/130698",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "https://jobicy.com/jobs/169514-senior-engineer-ai-data-platform": {
+      "company": "Vantage",
+      "title": "Senior Engineer, AI & Data Platform",
+      "url": "https://jobicy.com/jobs/169514-senior-engineer-ai-data-platform",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "https://jobicy.com/jobs/169513-senior-back-end-engineer-net-azure-creative-media-social-dr": {
+      "company": "Truelogic",
+      "title": "Senior Back-End Engineer (.NET/Azure) - Creative, Media & Social (DR)",
+      "url": "https://jobicy.com/jobs/169513-senior-back-end-engineer-net-azure-creative-media-social-dr",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "https://jobicy.com/jobs/162570-senior-software-engineer-24": {
+      "company": "Fever",
+      "title": "Senior Software Engineer",
+      "url": "https://jobicy.com/jobs/162570-senior-software-engineer-24",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "https://jobicy.com/jobs/155430-backend-engineer-pythonai-engineering-agent-foundations": {
+      "company": "GitLab",
+      "title": "Backend Engineer (Python),AI Engineering: Agent Foundations",
+      "url": "https://jobicy.com/jobs/155430-backend-engineer-pythonai-engineering-agent-foundations",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "https://jobicy.com/jobs/153227-senior-backend-engineer-boosters": {
+      "company": "Playson",
+      "title": "Senior Backend Engineer (Boosters)",
+      "url": "https://jobicy.com/jobs/153227-senior-backend-engineer-boosters",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "https://jobicy.com/jobs/146058-senior-software-engineer-game-engine": {
+      "company": "Playson",
+      "title": "Senior Software Engineer (Game Engine)",
+      "url": "https://jobicy.com/jobs/146058-senior-software-engineer-game-engine",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "https://jobicy.com/jobs/145995-ubuntu-linux-kernel-test-engineer": {
+      "company": "Canonical",
+      "title": "Ubuntu Linux Kernel Test Engineer",
+      "url": "https://jobicy.com/jobs/145995-ubuntu-linux-kernel-test-engineer",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "https://jobicy.com/jobs/153205-senior-backend-software-engineer-canada": {
+      "company": "Palmstreet",
+      "title": "Senior+ Backend Software Engineer - Canada",
+      "url": "https://jobicy.com/jobs/153205-senior-backend-software-engineer-canada",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "https://jobicy.com/jobs/153195-senior-backend-software-engineer-asia": {
+      "company": "Palmstreet",
+      "title": "Senior+ Backend Software Engineer - Asia",
+      "url": "https://jobicy.com/jobs/153195-senior-backend-software-engineer-asia",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "https://jobicy.com/jobs/149161-senior-integrations-engineer": {
+      "company": "NTT DATA",
+      "title": "Senior Integrations Engineer",
+      "url": "https://jobicy.com/jobs/149161-senior-integrations-engineer",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "https://jobicy.com/jobs/146081-senior-software-engineer-backend-platform-team": {
+      "company": "Cresta",
+      "title": "Senior Software Engineer, Backend - Platform Team",
+      "url": "https://jobicy.com/jobs/146081-senior-software-engineer-backend-platform-team",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "https://jobicy.com/jobs/169486-senior-developer-device-trust": {
+      "company": "1Password",
+      "title": "Senior Developer, Device Trust",
+      "url": "https://jobicy.com/jobs/169486-senior-developer-device-trust",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "https://jobicy.com/jobs/169478-full-stack-engineer-poland": {
+      "company": "Elevenlabs",
+      "title": "Full-Stack Engineer - Poland",
+      "url": "https://jobicy.com/jobs/169478-full-stack-engineer-poland",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "https://jobicy.com/jobs/169475-full-stack-engineer-frontend-leaning-elevenai": {
+      "company": "Elevenlabs",
+      "title": "Full-Stack Engineer (Frontend Leaning) - ElevenAI",
+      "url": "https://jobicy.com/jobs/169475-full-stack-engineer-frontend-leaning-elevenai",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "https://jobicy.com/jobs/169473-full-stack-engineer-front-end-leaning-poland": {
+      "company": "Elevenlabs",
+      "title": "Full-Stack Engineer (Front-End Leaning) - Poland",
+      "url": "https://jobicy.com/jobs/169473-full-stack-engineer-front-end-leaning-poland",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "https://jobicy.com/jobs/169470-senior-java-engineer-aws-microservices": {
+      "company": "Oowlish Technology",
+      "title": "Senior Java Engineer (AWS & Microservices)",
+      "url": "https://jobicy.com/jobs/169470-senior-java-engineer-aws-microservices",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "https://jobicy.com/jobs/169469-full-stack-engineer-backend-leaning-poland": {
+      "company": "Elevenlabs",
+      "title": "Full-Stack Engineer (Backend Leaning) - Poland",
+      "url": "https://jobicy.com/jobs/169469-full-stack-engineer-backend-leaning-poland",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "https://jobicy.com/jobs/169438-senior-engineering-manager-patient-new-verticals": {
+      "company": "Headway.co",
+      "title": "Senior Engineering Manager (Patient New Verticals)",
+      "url": "https://jobicy.com/jobs/169438-senior-engineering-manager-patient-new-verticals",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "https://jobicy.com/jobs/169399-staff-engineer-full-stack-java-kotlin-remote": {
+      "company": "Fanatics",
+      "title": "Staff Engineer - Full Stack (Java/Kotlin) REMOTE",
+      "url": "https://jobicy.com/jobs/169399-staff-engineer-full-stack-java-kotlin-remote",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "https://jobicy.com/jobs/169368-systems-engineer-mission-performance": {
+      "company": "Reliable Robotics Corporation",
+      "title": "Systems Engineer - Mission Performance",
+      "url": "https://jobicy.com/jobs/169368-systems-engineer-mission-performance",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "https://jobicy.com/jobs/169366-sr-simulation-software-engineer": {
+      "company": "Reliable Robotics Corporation",
+      "title": "Sr. Simulation Software Engineer",
+      "url": "https://jobicy.com/jobs/169366-sr-simulation-software-engineer",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "https://jobicy.com/jobs/169364-sr-systems-engineer-flight-planning-and-displays-systems": {
+      "company": "Reliable Robotics Corporation",
+      "title": "Sr. Systems Engineer (Flight Planning and Displays Systems)",
+      "url": "https://jobicy.com/jobs/169364-sr-systems-engineer-flight-planning-and-displays-systems",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "https://jobicy.com/jobs/169362-sr-fpga-engineer-certification": {
+      "company": "Reliable Robotics Corporation",
+      "title": "Sr. FPGA Engineer, Certification",
+      "url": "https://jobicy.com/jobs/169362-sr-fpga-engineer-certification",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "https://jobicy.com/jobs/169360-sr-systems-engineer": {
+      "company": "Reliable Robotics Corporation",
+      "title": "Sr. Systems Engineer",
+      "url": "https://jobicy.com/jobs/169360-sr-systems-engineer",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "https://jobicy.com/jobs/169358-sr-fpga-verification-engineer-radar": {
+      "company": "Reliable Robotics Corporation",
+      "title": "Sr. FPGA Verification Engineer, Radar",
+      "url": "https://jobicy.com/jobs/169358-sr-fpga-verification-engineer-radar",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "https://jobicy.com/jobs/169356-sr-fpga-design-engineer-radar": {
+      "company": "Reliable Robotics Corporation",
+      "title": "Sr. FPGA Design Engineer, Radar",
+      "url": "https://jobicy.com/jobs/169356-sr-fpga-design-engineer-radar",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "https://jobicy.com/jobs/169354-sr-software-integration-and-test-engineer": {
+      "company": "Reliable Robotics Corporation",
+      "title": "Sr. Software Integration and Test Engineer",
+      "url": "https://jobicy.com/jobs/169354-sr-software-integration-and-test-engineer",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "https://jobicy.com/jobs/169351-build-software-engineer": {
+      "company": "Reliable Robotics Corporation",
+      "title": "Build Software Engineer",
+      "url": "https://jobicy.com/jobs/169351-build-software-engineer",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "https://jobicy.com/jobs/169347-sr-flight-control-law-engineer": {
+      "company": "Reliable Robotics Corporation",
+      "title": "Sr. Flight Control Law Engineer",
+      "url": "https://jobicy.com/jobs/169347-sr-flight-control-law-engineer",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "https://jobicy.com/jobs/169344-sr-flight-software-engineer": {
+      "company": "Reliable Robotics Corporation",
+      "title": "Sr. Flight Software Engineer",
+      "url": "https://jobicy.com/jobs/169344-sr-flight-software-engineer",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "https://jobicy.com/jobs/169341-software-engineer-mission-systems": {
+      "company": "Reliable Robotics Corporation",
+      "title": "Software Engineer, Mission Systems",
+      "url": "https://jobicy.com/jobs/169341-software-engineer-mission-systems",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "https://jobicy.com/jobs/169338-radar-algorithms-engineer": {
+      "company": "Reliable Robotics Corporation",
+      "title": "Radar Algorithms Engineer",
+      "url": "https://jobicy.com/jobs/169338-radar-algorithms-engineer",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "https://jobicy.com/jobs/169335-flight-control-law-engineer": {
+      "company": "Reliable Robotics Corporation",
+      "title": "Flight Control Law Engineer",
+      "url": "https://jobicy.com/jobs/169335-flight-control-law-engineer",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "https://jobicy.com/jobs/169332-sr-systems-safety-engineer": {
+      "company": "Reliable Robotics Corporation",
+      "title": "Sr. Systems Safety Engineer",
+      "url": "https://jobicy.com/jobs/169332-sr-systems-safety-engineer",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "https://jobicy.com/jobs/169329-sr-guidance-engineer": {
+      "company": "Reliable Robotics Corporation",
+      "title": "Sr. Guidance Engineer",
+      "url": "https://jobicy.com/jobs/169329-sr-guidance-engineer",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "https://jobicy.com/jobs/169325-systems-engineer-mission-definition": {
+      "company": "Reliable Robotics Corporation",
+      "title": "Systems Engineer - Mission Definition",
+      "url": "https://jobicy.com/jobs/169325-systems-engineer-mission-definition",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "https://jobicy.com/jobs/169322-sr-gnc-engineer-navigation": {
+      "company": "Reliable Robotics Corporation",
+      "title": "Sr. GNC Engineer, Navigation",
+      "url": "https://jobicy.com/jobs/169322-sr-gnc-engineer-navigation",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/software-engineering-intern-%E2%80%93-mobile-backend-forward-deployed-fde-at-divyasree-developers-4501155688": {
+      "company": "DivyaSree Developers",
+      "title": "Software Engineering Intern – Mobile, Backend & Forward Deployed (FDE)",
+      "url": "https://in.linkedin.com/jobs/view/software-engineering-intern-%E2%80%93-mobile-backend-forward-deployed-fde-at-divyasree-developers-4501155688",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/software-engineering-intern-at-abhi-loans-4502140001": {
+      "company": "Abhi Loans",
+      "title": "Software Engineering Intern",
+      "url": "https://in.linkedin.com/jobs/view/software-engineering-intern-at-abhi-loans-4502140001",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/full-stack-engineer-at-xander-continental-llp-4502334347": {
+      "company": "Xander Continental LLP",
+      "title": "Full Stack Engineer",
+      "url": "https://in.linkedin.com/jobs/view/full-stack-engineer-at-xander-continental-llp-4502334347",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/mern-full-stack-developer-intern-at-online-promotion-house-4501164766": {
+      "company": "Online Promotion House",
+      "title": "Mern full stack developer intern",
+      "url": "https://in.linkedin.com/jobs/view/mern-full-stack-developer-intern-at-online-promotion-house-4501164766",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/2026-27-b-tech-graduates-delhi-ncr-intern-full-stack-agentic-ai-applications-development-at-tecnod8-ai-4502156261": {
+      "company": "Tecnod8.AI",
+      "title": "2026/27 B.Tech Graduates: Delhi/ NCR: Intern Full Stack (Agentic AI Applications) Development",
+      "url": "https://in.linkedin.com/jobs/view/2026-27-b-tech-graduates-delhi-ncr-intern-full-stack-agentic-ai-applications-development-at-tecnod8-ai-4502156261",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/java-dveloper-internship-in-pune-at-maxgen-technologies-pvt-ltd-4501892696": {
+      "company": "Maxgen technologies Pvt. Ltd.",
+      "title": "JAVA DVELOPER INTERNSHIP IN PUNE",
+      "url": "https://in.linkedin.com/jobs/view/java-dveloper-internship-in-pune-at-maxgen-technologies-pvt-ltd-4501892696",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "https://in.linkedin.com/jobs/view/tech-intern-at-rapidmate-4498646234": {
+      "company": "Rapidmate",
+      "title": "Tech Intern",
+      "url": "https://in.linkedin.com/jobs/view/tech-intern-at-rapidmate-4498646234",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "https://www.linkedin.com/jobs/view/intern-software-developer-at-sms-group-4502310575": {
+      "company": "SMS group",
+      "title": "Intern - Software Developer",
+      "url": "https://www.linkedin.com/jobs/view/intern-software-developer-at-sms-group-4502310575",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "https://fr.linkedin.com/jobs/view/stage-6-mois-d%C3%A9veloppeur-big-data-fullstack-f-h-at-natixis-corporate-investment-banking-4476434464": {
+      "company": "Natixis Corporate & Investment Banking",
+      "title": "Stage - 6 mois - Développeur Big Data/Fullstack F/H",
+      "url": "https://fr.linkedin.com/jobs/view/stage-6-mois-d%C3%A9veloppeur-big-data-fullstack-f-h-at-natixis-corporate-investment-banking-4476434464",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "https://kr.linkedin.com/jobs/view/software-engineering-intern-at-dassault-syst%C3%A8mes-4503081681": {
+      "company": "Dassault Systèmes",
+      "title": "Software Engineering Intern",
+      "url": "https://kr.linkedin.com/jobs/view/software-engineering-intern-at-dassault-syst%C3%A8mes-4503081681",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "https://www.linkedin.com/jobs/view/intern-software-developer-at-sms-group-usa-4501620407": {
+      "company": "SMS group USA",
+      "title": "Intern - Software Developer",
+      "url": "https://www.linkedin.com/jobs/view/intern-software-developer-at-sms-group-usa-4501620407",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
     }
   },
   "sent_keys": {
@@ -65224,6 +65616,398 @@
       "url": "https://jobicy.com/jobs/155357-senior-forward-deployed-engineer-2",
       "last_sent": "2026-12-16T12:43:50.420506+00:00",
       "first_seen": "2026-12-16T12:43:50.420506+00:00"
+    },
+    "palantir:::forward deployed software engineer commercial": {
+      "company": "Palantir",
+      "title": "Forward Deployed Software Engineer - Commercial",
+      "url": "https://jobs.lever.co/palantir/a20e5085-3a36-497e-bf09-11de7f3cb87e",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "ramp:::sales development representative new grad": {
+      "company": "Ramp",
+      "title": "Sales Development Representative | New Grad",
+      "url": "https://jobs.ashbyhq.com/ramp/59d37975-3e84-4d55-adb7-11dccf97ad88",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "benchling:::software engineer cloud infrastructure": {
+      "company": "Benchling",
+      "title": "Software Engineer, Cloud Infrastructure",
+      "url": "https://jobs.ashbyhq.com/benchling/23329cd4-9160-4ada-ae28-ce45449a2618",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "modal:::gtm associate": {
+      "company": "Modal",
+      "title": "GTM Associate",
+      "url": "https://jobs.ashbyhq.com/modal/31781946-f257-4256-a557-c6f12a72c281",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "cohere:::forward deployed engineer product infra": {
+      "company": "Cohere",
+      "title": "Forward Deployed Engineer - Product Infra",
+      "url": "https://jobs.ashbyhq.com/cohere/4c4ca464-3613-4d3d-96e1-980dc4f6e6c8",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "langchain:::senior backend engineer enterprise readiness identity": {
+      "company": "LangChain",
+      "title": "Senior Backend Engineer, Enterprise Readiness & Identity",
+      "url": "https://jobs.ashbyhq.com/langchain/6f32998b-111c-447b-b593-2b64c7de245d",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "langchain:::senior frontend engineer enterprise readiness identity": {
+      "company": "LangChain",
+      "title": "Senior Frontend Engineer, Enterprise Readiness & Identity",
+      "url": "https://jobs.ashbyhq.com/langchain/e4fc356c-e018-4356-8691-5e273d3b6208",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "statular yc s23:::founding engineer": {
+      "company": "Statular (YC S23)",
+      "title": "Founding Engineer",
+      "url": "https://www.workatastartup.com/jobs/130698",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "vantage:::senior engineer ai data platform": {
+      "company": "Vantage",
+      "title": "Senior Engineer, AI & Data Platform",
+      "url": "https://jobicy.com/jobs/169514-senior-engineer-ai-data-platform",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "truelogic:::senior back end engineer net azure creative media social dr": {
+      "company": "Truelogic",
+      "title": "Senior Back-End Engineer (.NET/Azure) - Creative, Media & Social (DR)",
+      "url": "https://jobicy.com/jobs/169513-senior-back-end-engineer-net-azure-creative-media-social-dr",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "fever:::senior software engineer": {
+      "company": "Fever",
+      "title": "Senior Software Engineer",
+      "url": "https://jobicy.com/jobs/162570-senior-software-engineer-24",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "gitlab:::backend engineer python ai engineering agent foundations": {
+      "company": "GitLab",
+      "title": "Backend Engineer (Python),AI Engineering: Agent Foundations",
+      "url": "https://jobicy.com/jobs/155430-backend-engineer-pythonai-engineering-agent-foundations",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "playson:::senior backend engineer boosters": {
+      "company": "Playson",
+      "title": "Senior Backend Engineer (Boosters)",
+      "url": "https://jobicy.com/jobs/153227-senior-backend-engineer-boosters",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "playson:::senior software engineer game engine": {
+      "company": "Playson",
+      "title": "Senior Software Engineer (Game Engine)",
+      "url": "https://jobicy.com/jobs/146058-senior-software-engineer-game-engine",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "canonical:::ubuntu linux kernel test engineer": {
+      "company": "Canonical",
+      "title": "Ubuntu Linux Kernel Test Engineer",
+      "url": "https://jobicy.com/jobs/145995-ubuntu-linux-kernel-test-engineer",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "palmstreet:::senior backend software engineer canada": {
+      "company": "Palmstreet",
+      "title": "Senior+ Backend Software Engineer - Canada",
+      "url": "https://jobicy.com/jobs/153205-senior-backend-software-engineer-canada",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "palmstreet:::senior backend software engineer asia": {
+      "company": "Palmstreet",
+      "title": "Senior+ Backend Software Engineer - Asia",
+      "url": "https://jobicy.com/jobs/153195-senior-backend-software-engineer-asia",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "ntt data:::senior integrations engineer": {
+      "company": "NTT DATA",
+      "title": "Senior Integrations Engineer",
+      "url": "https://jobicy.com/jobs/149161-senior-integrations-engineer",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "cresta:::senior software engineer backend platform team": {
+      "company": "Cresta",
+      "title": "Senior Software Engineer, Backend - Platform Team",
+      "url": "https://jobicy.com/jobs/146081-senior-software-engineer-backend-platform-team",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "1password:::senior developer device trust": {
+      "company": "1Password",
+      "title": "Senior Developer, Device Trust",
+      "url": "https://jobicy.com/jobs/169486-senior-developer-device-trust",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "elevenlabs:::full stack engineer poland": {
+      "company": "Elevenlabs",
+      "title": "Full-Stack Engineer - Poland",
+      "url": "https://jobicy.com/jobs/169478-full-stack-engineer-poland",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "elevenlabs:::full stack engineer frontend leaning elevenai": {
+      "company": "Elevenlabs",
+      "title": "Full-Stack Engineer (Frontend Leaning) - ElevenAI",
+      "url": "https://jobicy.com/jobs/169475-full-stack-engineer-frontend-leaning-elevenai",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "elevenlabs:::full stack engineer front end leaning poland": {
+      "company": "Elevenlabs",
+      "title": "Full-Stack Engineer (Front-End Leaning) - Poland",
+      "url": "https://jobicy.com/jobs/169473-full-stack-engineer-front-end-leaning-poland",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "oowlish technology:::senior java engineer aws microservices": {
+      "company": "Oowlish Technology",
+      "title": "Senior Java Engineer (AWS & Microservices)",
+      "url": "https://jobicy.com/jobs/169470-senior-java-engineer-aws-microservices",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "elevenlabs:::full stack engineer backend leaning poland": {
+      "company": "Elevenlabs",
+      "title": "Full-Stack Engineer (Backend Leaning) - Poland",
+      "url": "https://jobicy.com/jobs/169469-full-stack-engineer-backend-leaning-poland",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "headwayco:::senior engineering manager patient new verticals": {
+      "company": "Headway.co",
+      "title": "Senior Engineering Manager (Patient New Verticals)",
+      "url": "https://jobicy.com/jobs/169438-senior-engineering-manager-patient-new-verticals",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "fanatics:::staff engineer full stack java kotlin remote": {
+      "company": "Fanatics",
+      "title": "Staff Engineer - Full Stack (Java/Kotlin) REMOTE",
+      "url": "https://jobicy.com/jobs/169399-staff-engineer-full-stack-java-kotlin-remote",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "reliable robotics:::systems engineer mission performance": {
+      "company": "Reliable Robotics Corporation",
+      "title": "Systems Engineer - Mission Performance",
+      "url": "https://jobicy.com/jobs/169368-systems-engineer-mission-performance",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "reliable robotics:::sr simulation software engineer": {
+      "company": "Reliable Robotics Corporation",
+      "title": "Sr. Simulation Software Engineer",
+      "url": "https://jobicy.com/jobs/169366-sr-simulation-software-engineer",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "reliable robotics:::sr systems engineer flight planning and displays systems": {
+      "company": "Reliable Robotics Corporation",
+      "title": "Sr. Systems Engineer (Flight Planning and Displays Systems)",
+      "url": "https://jobicy.com/jobs/169364-sr-systems-engineer-flight-planning-and-displays-systems",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "reliable robotics:::sr fpga engineer certification": {
+      "company": "Reliable Robotics Corporation",
+      "title": "Sr. FPGA Engineer, Certification",
+      "url": "https://jobicy.com/jobs/169362-sr-fpga-engineer-certification",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "reliable robotics:::sr systems engineer": {
+      "company": "Reliable Robotics Corporation",
+      "title": "Sr. Systems Engineer",
+      "url": "https://jobicy.com/jobs/169360-sr-systems-engineer",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "reliable robotics:::sr fpga verification engineer radar": {
+      "company": "Reliable Robotics Corporation",
+      "title": "Sr. FPGA Verification Engineer, Radar",
+      "url": "https://jobicy.com/jobs/169358-sr-fpga-verification-engineer-radar",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "reliable robotics:::sr fpga design engineer radar": {
+      "company": "Reliable Robotics Corporation",
+      "title": "Sr. FPGA Design Engineer, Radar",
+      "url": "https://jobicy.com/jobs/169356-sr-fpga-design-engineer-radar",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "reliable robotics:::sr software integration and test engineer": {
+      "company": "Reliable Robotics Corporation",
+      "title": "Sr. Software Integration and Test Engineer",
+      "url": "https://jobicy.com/jobs/169354-sr-software-integration-and-test-engineer",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "reliable robotics:::build software engineer": {
+      "company": "Reliable Robotics Corporation",
+      "title": "Build Software Engineer",
+      "url": "https://jobicy.com/jobs/169351-build-software-engineer",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "reliable robotics:::sr flight control law engineer": {
+      "company": "Reliable Robotics Corporation",
+      "title": "Sr. Flight Control Law Engineer",
+      "url": "https://jobicy.com/jobs/169347-sr-flight-control-law-engineer",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "reliable robotics:::sr flight software engineer": {
+      "company": "Reliable Robotics Corporation",
+      "title": "Sr. Flight Software Engineer",
+      "url": "https://jobicy.com/jobs/169344-sr-flight-software-engineer",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "reliable robotics:::software engineer mission systems": {
+      "company": "Reliable Robotics Corporation",
+      "title": "Software Engineer, Mission Systems",
+      "url": "https://jobicy.com/jobs/169341-software-engineer-mission-systems",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "reliable robotics:::radar algorithms engineer": {
+      "company": "Reliable Robotics Corporation",
+      "title": "Radar Algorithms Engineer",
+      "url": "https://jobicy.com/jobs/169338-radar-algorithms-engineer",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "reliable robotics:::flight control law engineer": {
+      "company": "Reliable Robotics Corporation",
+      "title": "Flight Control Law Engineer",
+      "url": "https://jobicy.com/jobs/169335-flight-control-law-engineer",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "reliable robotics:::sr systems safety engineer": {
+      "company": "Reliable Robotics Corporation",
+      "title": "Sr. Systems Safety Engineer",
+      "url": "https://jobicy.com/jobs/169332-sr-systems-safety-engineer",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "reliable robotics:::sr guidance engineer": {
+      "company": "Reliable Robotics Corporation",
+      "title": "Sr. Guidance Engineer",
+      "url": "https://jobicy.com/jobs/169329-sr-guidance-engineer",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "reliable robotics:::systems engineer mission definition": {
+      "company": "Reliable Robotics Corporation",
+      "title": "Systems Engineer - Mission Definition",
+      "url": "https://jobicy.com/jobs/169325-systems-engineer-mission-definition",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "reliable robotics:::sr gnc engineer navigation": {
+      "company": "Reliable Robotics Corporation",
+      "title": "Sr. GNC Engineer, Navigation",
+      "url": "https://jobicy.com/jobs/169322-sr-gnc-engineer-navigation",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "divyasree developers:::software engineering intern mobile backend forward deployed fde": {
+      "company": "DivyaSree Developers",
+      "title": "Software Engineering Intern – Mobile, Backend & Forward Deployed (FDE)",
+      "url": "https://in.linkedin.com/jobs/view/software-engineering-intern-%E2%80%93-mobile-backend-forward-deployed-fde-at-divyasree-developers-4501155688",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "abhi loans:::software engineering intern": {
+      "company": "Abhi Loans",
+      "title": "Software Engineering Intern",
+      "url": "https://in.linkedin.com/jobs/view/software-engineering-intern-at-abhi-loans-4502140001",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "xander continental llp:::full stack engineer": {
+      "company": "Xander Continental LLP",
+      "title": "Full Stack Engineer",
+      "url": "https://in.linkedin.com/jobs/view/full-stack-engineer-at-xander-continental-llp-4502334347",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "online promotion house:::mern full stack developer intern": {
+      "company": "Online Promotion House",
+      "title": "Mern full stack developer intern",
+      "url": "https://in.linkedin.com/jobs/view/mern-full-stack-developer-intern-at-online-promotion-house-4501164766",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "tecnod8ai:::2026 27 b tech graduates delhi ncr intern full stack agentic ai applications development": {
+      "company": "Tecnod8.AI",
+      "title": "2026/27 B.Tech Graduates: Delhi/ NCR: Intern Full Stack (Agentic AI Applications) Development",
+      "url": "https://in.linkedin.com/jobs/view/2026-27-b-tech-graduates-delhi-ncr-intern-full-stack-agentic-ai-applications-development-at-tecnod8-ai-4502156261",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "maxgen:::java dveloper internship in pune": {
+      "company": "Maxgen technologies Pvt. Ltd.",
+      "title": "JAVA DVELOPER INTERNSHIP IN PUNE",
+      "url": "https://in.linkedin.com/jobs/view/java-dveloper-internship-in-pune-at-maxgen-technologies-pvt-ltd-4501892696",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "rapidmate:::tech intern": {
+      "company": "Rapidmate",
+      "title": "Tech Intern",
+      "url": "https://in.linkedin.com/jobs/view/tech-intern-at-rapidmate-4498646234",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "sms:::intern software developer": {
+      "company": "SMS group",
+      "title": "Intern - Software Developer",
+      "url": "https://www.linkedin.com/jobs/view/intern-software-developer-at-sms-group-4502310575",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "natixis corporate investment banking:::stage 6 mois développeur big data fullstack f h": {
+      "company": "Natixis Corporate & Investment Banking",
+      "title": "Stage - 6 mois - Développeur Big Data/Fullstack F/H",
+      "url": "https://fr.linkedin.com/jobs/view/stage-6-mois-d%C3%A9veloppeur-big-data-fullstack-f-h-at-natixis-corporate-investment-banking-4476434464",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "dassault systèmes:::software engineering intern": {
+      "company": "Dassault Systèmes",
+      "title": "Software Engineering Intern",
+      "url": "https://kr.linkedin.com/jobs/view/software-engineering-intern-at-dassault-syst%C3%A8mes-4503081681",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
+    },
+    "sms usa:::intern software developer": {
+      "company": "SMS group USA",
+      "title": "Intern - Software Developer",
+      "url": "https://www.linkedin.com/jobs/view/intern-software-developer-at-sms-group-usa-4501620407",
+      "last_sent": "2026-12-17T07:34:08.651153+00:00",
+      "first_seen": "2026-12-17T07:34:08.651153+00:00"
     }
   }
 }
